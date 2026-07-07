@@ -1,0 +1,1430 @@
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          1
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.652760285776
+  Deviation from target       :                                  1.653E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   21.4     0.00000539     -1239.0103683951 -1.24E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.652447834343
+  Deviation from target       :                                  1.652E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   23.1     0.00000359     -1239.0103696792 -1.28E-06
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.652051621533
+  Deviation from target       :                                  1.652E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   22.4     0.00000210     -1239.0103706537 -9.75E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.651910563114
+  Deviation from target       :                                  1.652E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01   22.5     0.00000147     -1239.0103708606 -2.07E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.651797303119
+  Deviation from target       :                                  1.652E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     5 OT DIIS     0.80E-01   22.3     0.00000076     -1239.0103709801 -1.20E-07
+
+  *** SCF run converged in     5 steps ***
+
+
+  Electronic density on regular grids:       -521.9999999965        0.0000000035
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000032
+  Total charge density g-space grids:           0.0000000032
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    793.18092660690616
+  Hartree energy:                                            1015.40968130817339
+  Exchange-correlation energy:                               -215.15078594839531
+  Hartree-Fock Exchange energy:                               -52.15630634968410
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1239.01037098014126
+
+  outer SCF iter =    1 RMS gradient =   0.76E-06 energy =      -1239.0103709801
+  outer SCF loop converged in   1 iterations or    5 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.651797303119
+  Deviation from target       :                                  1.652E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          2
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.160087397948
+  Deviation from target       :                                  1.160E+00
+  Strength of constraint      :                             8.588207973950
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   22.4     0.00000187     -1227.6642709858 -1.23E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.160058769194
+  Deviation from target       :                                  1.160E+00
+  Strength of constraint      :                             8.588207973950
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   22.1     0.00000179     -1227.6642710923 -1.07E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.160059415245
+  Deviation from target       :                                  1.160E+00
+  Strength of constraint      :                             8.588207973950
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   22.5     0.00000124     -1227.6642711511 -5.88E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.160038750425
+  Deviation from target       :                                  1.160E+00
+  Strength of constraint      :                             8.588207973950
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01   22.3     0.00000103     -1227.6642712769 -1.26E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.160025075119
+  Deviation from target       :                                  1.160E+00
+  Strength of constraint      :                             8.588207973950
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     5 OT DIIS     0.80E-01   23.0     0.00000096     -1227.6642713847 -1.08E-07
+
+  *** SCF run converged in     5 steps ***
+
+
+  Electronic density on regular grids:       -521.9999999965        0.0000000035
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000032
+  Total charge density g-space grids:           0.0000000032
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    794.77431184337161
+  Hartree energy:                                            1015.39397810191758
+  Exchange-correlation energy:                               -215.29154402647396
+  Hartree-Fock Exchange energy:                               -52.20140832000565
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1227.66427138473273
+
+  outer SCF iter =    1 RMS gradient =   0.96E-06 energy =      -1227.6642713847
+  outer SCF loop converged in   1 iterations or    5 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.160025075119
+  Deviation from target       :                                  1.160E+00
+  Strength of constraint      :                             8.588207973950
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          3
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.025501425204
+  Deviation from target       :                                  1.026E+00
+  Strength of constraint      :                           102.059275527529
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   21.7     0.00000048     -1129.7676453957 -1.13E+03
+
+  *** SCF run converged in     1 steps ***
+
+
+  Electronic density on regular grids:       -521.9999999965        0.0000000035
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000032
+  Total charge density g-space grids:           0.0000000032
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    794.88414079493282
+  Hartree energy:                                            1018.44342705999134
+  Exchange-correlation energy:                               -215.27452177122242
+  Hartree-Fock Exchange energy:                               -52.18047840452729
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1129.76764539570627
+
+  outer SCF iter =    1 RMS gradient =   0.48E-06 energy =      -1129.7676453957
+  outer SCF loop converged in   1 iterations or    1 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -1.000000000000
+  Current value of constraint :                             0.025501425204
+  Deviation from target       :                                  1.026E+00
+  Strength of constraint      :                           102.059275527529
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          1
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.652760285692
+  Deviation from target       :                                  1.003E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   20.9     0.00000539     -1239.0136183950 -1.24E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.652447834261
+  Deviation from target       :                                  1.002E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   21.5     0.00000359     -1239.0136196792 -1.28E-06
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.652051622992
+  Deviation from target       :                                  1.002E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   21.5     0.00000210     -1239.0136206537 -9.75E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.651910564838
+  Deviation from target       :                                  1.002E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01   21.5     0.00000147     -1239.0136208606 -2.07E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.651797303085
+  Deviation from target       :                                  1.002E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     5 OT DIIS     0.80E-01   21.5     0.00000076     -1239.0136209801 -1.20E-07
+
+  *** SCF run converged in     5 steps ***
+
+
+  Electronic density on regular grids:       -521.9999999965        0.0000000035
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000032
+  Total charge density g-space grids:           0.0000000032
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    793.18092660269258
+  Hartree energy:                                            1015.40968131009379
+  Exchange-correlation energy:                               -215.15078594718975
+  Hartree-Fock Exchange energy:                               -52.15630634859166
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1239.01362098013669
+
+  outer SCF iter =    1 RMS gradient =   0.76E-06 energy =      -1239.0136209801
+  outer SCF loop converged in   1 iterations or    5 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.651797303085
+  Deviation from target       :                                  1.002E+00
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          2
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.259666448947
+  Deviation from target       :                                  6.097E-01
+  Strength of constraint      :                             5.212591530795
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   21.2     0.00000211     -1235.1338325846 -1.24E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.259627707854
+  Deviation from target       :                                  6.096E-01
+  Strength of constraint      :                             5.212591530795
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   21.6     0.00000159     -1235.1338327818 -1.97E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.259586724361
+  Deviation from target       :                                  6.096E-01
+  Strength of constraint      :                             5.212591530795
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   21.7     0.00000137     -1235.1338329377 -1.56E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.259551121712
+  Deviation from target       :                                  6.096E-01
+  Strength of constraint      :                             5.212591530795
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01   21.8     0.00000083     -1235.1338330465 -1.09E-07
+
+  *** SCF run converged in     4 steps ***
+
+
+  Electronic density on regular grids:       -521.9999999965        0.0000000035
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000032
+  Total charge density g-space grids:           0.0000000032
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    794.81371310973839
+  Hartree energy:                                            1014.73266300751652
+  Exchange-correlation energy:                               -215.33883077246600
+  Hartree-Fock Exchange energy:                               -52.21657382221508
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1235.13383304645890
+
+  outer SCF iter =    1 RMS gradient =   0.83E-06 energy =      -1235.1338330465
+  outer SCF loop converged in   1 iterations or    4 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.259551121712
+  Deviation from target       :                                  6.096E-01
+  Strength of constraint      :                             5.212591530795
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          3
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055463457991
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   20.6     0.00000108     -1223.7109084690 -1.22E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055461633347
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   21.7     0.00000104     -1223.7109085284 -5.94E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055460340903
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   21.5     0.00000102     -1223.7109085992 -7.07E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055458361004
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01   21.4     0.00000101     -1223.7109087208 -1.22E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055457501656
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     5 OT DIIS     0.80E-01   21.5     0.00000100     -1223.7109088115 -9.07E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055457058108
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     6 OT DIIS     0.80E-01   21.5     0.00000100     -1223.7109088989 -8.74E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456852095
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     7 OT DIIS     0.80E-01   21.5     0.00000100     -1223.7109089782 -7.93E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456810084
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     8 OT SD       0.80E-01   22.1     0.00000100     -1223.7109090160 -3.78E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456775131
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     9 OT SD       0.80E-01   21.8     0.00000100     -1223.7109090710 -5.49E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456742218
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    10 OT SD       0.80E-01   21.4     0.00000100     -1223.7109091260 -5.50E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456711703
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    11 OT SD       0.80E-01   21.5     0.00000100     -1223.7109091811 -5.51E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456683758
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    12 OT SD       0.80E-01   21.6     0.00000100     -1223.7109092362 -5.52E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456658712
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    13 OT SD       0.80E-01   21.6     0.00000100     -1223.7109092915 -5.53E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456636788
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    14 OT SD       0.80E-01   21.5     0.00000100     -1223.7109093468 -5.54E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456616894
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    15 OT SD       0.80E-01   21.8     0.00000101     -1223.7109094023 -5.55E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456600329
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    16 OT SD       0.80E-01   21.4     0.00000101     -1223.7109094579 -5.56E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456584500
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    17 OT SD       0.80E-01   21.6     0.00000101     -1223.7109095136 -5.57E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456572292
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    18 OT SD       0.80E-01   21.6     0.00000101     -1223.7109095694 -5.58E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456559366
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    19 OT SD       0.80E-01   21.5     0.00000101     -1223.7109096253 -5.59E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456550576
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    20 OT SD       0.80E-01   21.6     0.00000102     -1223.7109096814 -5.60E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456539671
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    21 OT SD       0.80E-01   21.8     0.00000104     -1223.7109097373 -5.60E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456533299
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    22 OT SD       0.80E-01   21.7     0.00000109     -1223.7109097929 -5.56E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456524273
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    23 OT SD       0.80E-01   21.5     0.00000120     -1223.7109098471 -5.42E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456518497
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    24 OT SD       0.80E-01   21.6     0.00000145     -1223.7109098974 -5.03E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456513180
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    25 OT SD       0.80E-01   21.5     0.00000194     -1223.7109099375 -4.01E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456503103
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    26 OT SD       0.80E-01   21.4     0.00000283     -1223.7109099502 -1.27E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456508783
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    27 OT SD       0.80E-01   21.5     0.00000437     -1223.7109098921  5.81E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456479965
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    28 OT SD       0.80E-01   21.8     0.00000692     -1223.7109096486  2.44E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456518548
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    29 OT DIIS     0.80E-01   21.5     0.00001107     -1223.7109089243  7.24E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456771792
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    30 OT SD       0.80E-01   21.5     0.00000099     -1223.7109083586  5.66E-07
+
+  *** SCF run converged in    30 steps ***
+
+
+  Electronic density on regular grids:       -522.0000000079       -0.0000000079
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:       -0.0000000083
+  Total charge density g-space grids:          -0.0000000083
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    795.28961353642001
+  Hartree energy:                                            1016.56136430980177
+  Exchange-correlation energy:                               -215.33957386399283
+  Hartree-Fock Exchange energy:                               -52.22895895865329
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1223.71090835864379
+
+  outer SCF iter =    1 RMS gradient =   0.99E-06 energy =      -1223.7109083586
+  outer SCF loop converged in   1 iterations or   30 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.055456771792
+  Deviation from target       :                                  4.055E-01
+  Strength of constraint      :                            30.357840977829
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          4
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.009903393517
+  Deviation from target       :                                  3.599E-01
+  Strength of constraint      :                           332.342036744775
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   20.5     0.00000101     -1111.9954161649 -1.11E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.009903356865
+  Deviation from target       :                                  3.599E-01
+  Strength of constraint      :                           332.342036744775
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   21.3     0.00000148     -1111.9954162014 -3.65E-08
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.009903355331
+  Deviation from target       :                                  3.599E-01
+  Strength of constraint      :                           332.342036744775
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   21.2     0.00000092     -1111.9954162231 -2.16E-08
+
+  *** SCF run converged in     3 steps ***
+
+
+  Electronic density on regular grids:       -522.0000000077       -0.0000000077
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:       -0.0000000081
+  Total charge density g-space grids:          -0.0000000081
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    793.80461855237013
+  Hartree energy:                                            1022.13532164321214
+  Exchange-correlation energy:                               -215.11882380046663
+  Hartree-Fock Exchange energy:                               -52.12540117663937
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             -1111.99541622308266
+
+  outer SCF iter =    1 RMS gradient =   0.92E-06 energy =      -1111.9954162231
+  outer SCF loop converged in   1 iterations or    3 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.009903355331
+  Deviation from target       :                                  3.599E-01
+  Strength of constraint      :                           332.342036744775
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          5
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.000069128846
+  Deviation from target       :                                  3.501E-01
+  Strength of constraint      :                         38834.508141745056
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   22.2     0.00000091     12378.9458084823  1.24E+04
+
+  *** SCF run converged in     1 steps ***
+
+
+  Electronic density on regular grids:       -522.0000000055       -0.0000000055
+  Core density on regular grids:              521.9999999997       -0.0000000003
+  Total charge density on r-space grids:       -0.0000000059
+  Total charge density g-space grids:          -0.0000000059
+
+  Overlap energy of the core charge distribution:               0.00001237929457
+  Self energy of the core charge distribution:              -2780.16849991945173
+  Core Hamiltonian energy:                                    797.75994449888151
+  Hartree energy:                                            1034.88056950866689
+  Exchange-correlation energy:                               -215.80960085755407
+  Hartree-Fock Exchange energy:                               -52.34539343336867
+  Dispersion energy:                                           -0.13365804349985
+
+  Total energy:                                             12378.94580848225633
+
+  outer SCF iter =    1 RMS gradient =   0.91E-06 energy =      12378.9458084823
+  outer SCF loop converged in   1 iterations or    1 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.000069128846
+  Deviation from target       :                                  3.501E-01
+  Strength of constraint      :                         38834.508141745056
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================

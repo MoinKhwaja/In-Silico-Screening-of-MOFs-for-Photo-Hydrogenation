@@ -1,0 +1,101 @@
+&GLOBAL
+  PROJECT_NAME hse06_sp
+  PRINT_LEVEL MEDIUM
+  RUN_TYPE ENERGY
+&END GLOBAL
+
+&FORCE_EVAL
+  METHOD Quickstep
+  &DFT
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_MOLOPT_UCL
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_MOLOPT
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_ADMM_MOLOPT
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_ADMM
+    POTENTIAL_FILE_NAME /home/3/uh03203/Documents/cp2k/data/GTH_POTENTIALS
+    WFN_RESTART_FILE_NAME ../../../../../../DFT/complete_dft_input/74ace65/s0-RESTART.wfn
+    MULTIPLICITY 1
+
+    &MGRID
+      CUTOFF 450
+      REL_CUTOFF 60
+      NGRIDS 4
+    &END MGRID
+
+    &QS
+      METHOD GPW
+      EPS_DEFAULT 1.0E-12
+    &END QS
+
+    &AUXILIARY_DENSITY_MATRIX_METHOD
+      METHOD BASIS_PROJECTION
+      ADMM_PURIFICATION_METHOD MO_DIAG
+    &END AUXILIARY_DENSITY_MATRIX_METHOD
+
+    &SCF
+      SCF_GUESS RESTART
+      EPS_SCF 1.0E-6
+      MAX_SCF 100
+      &OT
+        MINIMIZER DIIS
+        PRECONDITIONER FULL_SINGLE_INVERSE
+      &END OT
+      &OUTER_SCF
+        EPS_SCF 1.0E-6
+        MAX_SCF 50
+      &END OUTER_SCF
+    &END SCF
+
+    &XC
+      &XC_FUNCTIONAL
+        &PBE
+          SCALE_X 0.0
+          SCALE_C 1.0
+        &END PBE
+        &XWPBE
+          SCALE_X -0.25
+          SCALE_X0 1.0
+          OMEGA 0.11
+        &END XWPBE
+      &END XC_FUNCTIONAL
+      &HF
+        &SCREENING
+          EPS_SCHWARZ 1.0E-6
+          SCREEN_ON_INITIAL_P TRUE
+        &END SCREENING
+        &INTERACTION_POTENTIAL
+          POTENTIAL_TYPE SHORTRANGE
+          OMEGA 0.11
+        &END INTERACTION_POTENTIAL
+        FRACTION 0.25
+        &MEMORY
+          MAX_MEMORY 2400
+        &END MEMORY
+      &END HF
+      &vdW_POTENTIAL
+        DISPERSION_FUNCTIONAL PAIR_POTENTIAL
+        &PAIR_POTENTIAL
+          TYPE DFTD3
+          REFERENCE_FUNCTIONAL HSE06
+          PARAMETER_FILE_NAME /home/3/uh03203/Documents/cp2k/data/dftd3.dat
+          R_CUTOFF 10
+        &END PAIR_POTENTIAL
+      &END vdW_POTENTIAL
+    &END XC
+
+    &PRINT
+      &MO_CUBES
+        NHOMO 1
+        NLUMO 1
+        WRITE_CUBE FALSE
+      &END MO_CUBES
+      &V_HARTREE_CUBE
+        STRIDE 2 2 2
+      &END V_HARTREE_CUBE
+      &E_DENSITY_CUBE
+        STRIDE 2 2 2
+      &END E_DENSITY_CUBE
+    &END PRINT
+  &END DFT
+
+  @INCLUDE 's0_admm.subsys'
+&END FORCE_EVAL

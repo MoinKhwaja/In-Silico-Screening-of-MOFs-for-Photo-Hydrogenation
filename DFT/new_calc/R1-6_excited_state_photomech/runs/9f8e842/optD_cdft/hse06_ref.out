@@ -1,0 +1,2751 @@
+ POWELL| Error in trust region
+ POWELL| Error in trust region
+              XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                          30000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       F (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             83 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               4
+ DBCSR| OMP: Current number of threads                                         2
+ DBCSR| OMP: Max number of threads                                             2
+ DBCSR| ACC: Number of devices/node                                            1
+ DBCSR| ACC: Number of stack-buffers per thread                                8 (U)
+ DBCSR| ACC: Avoid driver after busy                                           F (U)
+ DBCSR| ACC: Process inhomogeneous stacks                                      T (U)
+ DBCSR| ACC: Min. flop for processing                                          0 (U)
+ DBCSR| ACC: Min. flop for sorting                                          4000 (U)
+ DBCSR| ACC: Number of binning bins                                         4096 (U)
+ DBCSR| ACC: Size of binning bins                                             16 (U)
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-06-07 19:06:38.127
+ ***** ** ***  *** **   PROGRAM STARTED ON                                  r7n1
+ **    ****   ******    PROGRAM STARTED BY                               uh03203
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1649442
+  **** **  *******  **  PROGRAM STARTED IN /gs/fs/tga-harada/Moin/HTP_MOF/mof_df
+                                           t/Review_one/new_calc/R1-6_excited_st
+                                           ate_photomech/runs/9f8e842/optD_cdft
+
+ CP2K| version string:                                       CP2K version 2024.1
+ CP2K| source code revision number:                                  git:b4a17a5
+ CP2K| cp2kflags: omp libint fftw3 libxc libgrpp elpa elpa_nvidia_gpu parallel m
+ CP2K|            pi_f08 scalapack cosma xsmm dbcsr_acc plumed2 spglib mkl siriu
+ CP2K|            us libvori libbqb offload_cuda spla_gemm_offloading libvdwxc h
+ CP2K|            hdf5
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                       Fri Mar 22 01:50:50 PM JST 2024
+ CP2K| Program compiled on                                                 r1n10
+ CP2K| Program compiled for                                           local_cuda
+ CP2K| Data directory path      /gs/fs/hpe/fukuoka/builds/cp2k/v2024.1/cp2k/data
+ CP2K| Input file name                                             hse06_ref.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name            /home/3/uh03203/Documents/cp2k/data/BASI
+ GLOBAL| Potential file name            /home/3/uh03203/Documents/cp2k/data/GTH_
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                       s1_final.xyz
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                  hse06_ref
+ GLOBAL| Run type                                                         ENERGY
+ GLOBAL| FFT library                                                       FFTW3
+ GLOBAL| Diagonalization library                                            ELPA
+ GLOBAL| DGEMM library                                                      SPLA
+ GLOBAL| Minimum number of eigenvectors for ELPA usage                        16
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                     COSMA
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| FFTs using library dependent lengths                                  F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                               MEDIUM
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             4
+ GLOBAL| Number of threads for this process                                    2
+ GLOBAL| This output is from process                                           0
+ GLOBAL| Stack size for threads created by OpenMP (OMP_STACKSIZE)        default
+ GLOBAL| CPU model name                          AMD EPYC 9654 96-Core Processor
+ GLOBAL| CPUID                                                              1003
+ GLOBAL| Compiled for CPUID                                                 1000
+
+ *** HINT in environment.F:920 :: The compiler target flags (x86_sse4)     ***
+ *** used to build this binary cannot exploit all extensions of this CPU   ***
+ *** model (x86_avx512). Consider compiler target flags as part of FCFLAGS ***
+ *** and CFLAGS (ARCH file).                                               ***
+
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            791704676     791704676     791704676     791704676
+ MEMORY| MemFree             679150008     679150008     679150008     679150008
+ MEMORY| Buffers                   116           116           116           116
+ MEMORY| Cached               47242500      47242500      47242500      47242500
+ MEMORY| Slab                 47836936      47836936      47836936      47836936
+ MEMORY| SReclaimable         25085416      25085416      25085416      25085416
+ MEMORY| MemLikelyFree       751478040     751478040     751478040     751478040
+
+
+ *** Fundamental physical constants (SI units) ***
+
+ *** Literature: B. J. Mohr and B. N. Taylor,
+ ***             CODATA recommended values of the fundamental physical
+ ***             constants: 2006, Web Version 5.1
+ ***             http://physics.nist.gov/constants
+
+ Speed of light in vacuum [m/s]                             2.99792458000000E+08
+ Magnetic constant or permeability of vacuum [N/A**2]       1.25663706143592E-06
+ Electric constant or permittivity of vacuum [F/m]          8.85418781762039E-12
+ Planck constant (h) [J*s]                                  6.62606896000000E-34
+ Planck constant (h-bar) [J*s]                              1.05457162825177E-34
+ Elementary charge [C]                                      1.60217648700000E-19
+ Electron mass [kg]                                         9.10938215000000E-31
+ Electron g factor [ ]                                     -2.00231930436220E+00
+ Proton mass [kg]                                           1.67262163700000E-27
+ Fine-structure constant                                    7.29735253760000E-03
+ Rydberg constant [1/m]                                     1.09737315685270E+07
+ Avogadro constant [1/mol]                                  6.02214179000000E+23
+ Boltzmann constant [J/K]                                   1.38065040000000E-23
+ Atomic mass unit [kg]                                      1.66053878200000E-27
+ Bohr radius [m]                                            5.29177208590000E-11
+
+ *** Conversion factors ***
+
+ [u] -> [a.u.]                                              1.82288848426455E+03
+ [Angstrom] -> [Bohr] = [a.u.]                              1.88972613288564E+00
+ [a.u.] = [Bohr] -> [Angstrom]                              5.29177208590000E-01
+ [a.u.] -> [s]                                              2.41888432650478E-17
+ [a.u.] -> [fs]                                             2.41888432650478E-02
+ [a.u.] -> [J]                                              4.35974393937059E-18
+ [a.u.] -> [N]                                              8.23872205491840E-08
+ [a.u.] -> [K]                                              3.15774647902944E+05
+ [a.u.] -> [kJ/mol]                                         2.62549961709828E+03
+ [a.u.] -> [kcal/mol]                                       6.27509468713739E+02
+ [a.u.] -> [Pa]                                             2.94210107994716E+13
+ [a.u.] -> [bar]                                            2.94210107994716E+08
+ [a.u.] -> [atm]                                            2.90362800883016E+08
+ [a.u.] -> [eV]                                             2.72113838565563E+01
+ [a.u.] -> [Hz]                                             6.57968392072181E+15
+ [a.u.] -> [1/cm] (wave numbers)                            2.19474631370540E+05
+ [a.u./Bohr**2] -> [1/cm]                                   5.14048714338585E+03
+ 
+
+ CELL_TOP| Volume [angstrom^3]:                                      2225.009011
+ CELL_TOP| Vector a [angstrom     6.873     0.000     0.000   |a| =     6.872570
+ CELL_TOP| Vector b [angstrom    -2.288    19.340     0.000   |b| =    19.474499
+ CELL_TOP| Vector c [angstrom    -2.297    -9.681    16.740   |c| =    19.474113
+ CELL_TOP| Angle (b,c), alpha [degree]:                               118.674663
+ CELL_TOP| Angle (a,c), beta  [degree]:                                96.774547
+ CELL_TOP| Angle (a,b), gamma [degree]:                                96.745689
+ CELL_TOP| Numerically orthorhombic:                                          NO
+ CELL_TOP| Periodicity                                                       XYZ
+
+ CELL| Volume [angstrom^3]:                                          2225.009011
+ CELL| Vector a [angstrom]:       6.873     0.000     0.000   |a| =     6.872570
+ CELL| Vector b [angstrom]:      -2.288    19.340     0.000   |b| =    19.474499
+ CELL| Vector c [angstrom]:      -2.297    -9.681    16.740   |c| =    19.474113
+ CELL| Angle (b,c), alpha [degree]:                                   118.674663
+ CELL| Angle (a,c), beta  [degree]:                                    96.774547
+ CELL| Angle (a,b), gamma [degree]:                                    96.745689
+ CELL| Numerically orthorhombic:                                              NO
+ CELL| Periodicity                                                           XYZ
+
+ CELL_REF| Volume [angstrom^3]:                                      2225.009011
+ CELL_REF| Vector a [angstrom     6.873     0.000     0.000   |a| =     6.872570
+ CELL_REF| Vector b [angstrom    -2.288    19.340     0.000   |b| =    19.474499
+ CELL_REF| Vector c [angstrom    -2.297    -9.681    16.740   |c| =    19.474113
+ CELL_REF| Angle (b,c), alpha [degree]:                               118.674663
+ CELL_REF| Angle (a,c), beta  [degree]:                                96.774547
+ CELL_REF| Angle (a,b), gamma [degree]:                                96.745689
+ CELL_REF| Numerically orthorhombic:                                          NO
+ CELL_REF| Periodicity                                                       XYZ
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2024)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+ DFT| Spin restricted Kohn-Sham (RKS) calculation                            RKS
+ DFT| Multiplicity                                                             1
+ DFT| Number of spin states                                                    1
+ DFT| Charge                                                                   0
+ DFT| Self-interaction correction (SIC)                                       NO
+ DFT| Cutoffs: density                                              1.000000E-10
+ DFT|          gradient                                             1.000000E-10
+ DFT|          tau                                                  1.000000E-10
+ DFT|          cutoff_smoothing_range                               0.000000E+00
+ DFT| XC density smoothing                                                  NONE
+ DFT| XC derivatives                                                          PW
+
+ FUNCTIONAL| PBE:
+ FUNCTIONAL| J.P.Perdew, K.Burke, M.Ernzerhof, Phys. Rev. Letter, vol. 77, n 18,
+ FUNCTIONAL|  pp. 3865-3868, (1996)sx=0.000sc=1.000{spin unpolarized}           
+ FUNCTIONAL| XWPBE:
+ FUNCTIONAL| Jochen Heyd and Gustavo E. Scuseria, J. Chem. Phys., 120, 7274 {LDA
+ FUNCTIONAL|  version}                                                          
+
+ vdW POTENTIAL|                                                   Pair Potential
+ vdW POTENTIAL|          DFT-D3 (Version 3.1)
+ vdW POTENTIAL|          Potential Form: S. Grimme et al, JCP 132: 154104 (2010)
+ vdW POTENTIAL|          Zero Damping
+ vdW POTENTIAL|          Cutoff Radius [Bohr]:                             18.90
+ vdW POTENTIAL|          s6 Scaling Factor:                               1.0000
+ vdW POTENTIAL|          sr6 Scaling Factor:                              1.1290
+ vdW POTENTIAL|          s8 Scaling Factor:                               0.1090
+ vdW POTENTIAL|          Cutoff for CN calculation:                   0.1000E-05
+
+ QS| Method:                                                                 GPW
+ QS| Density plane wave grid type                        NON-SPHERICAL FULLSPACE
+ QS| Number of grid levels:                                                    4
+ QS| Density cutoff [a.u.]:                                                225.0
+ QS| Multi grid cutoff [a.u.]: 1) grid level                               225.0
+ QS|                           2) grid level                                75.0
+ QS|                           3) grid level                                25.0
+ QS|                           4) grid level                                 8.3
+ QS| Grid level progression factor:                                          3.0
+ QS| Relative density cutoff [a.u.]:                                        30.0
+ QS| Interaction thresholds: eps_pgf_orb:                                1.0E-06
+ QS|                         eps_filter_matrix:                          0.0E+00
+ QS|                         eps_core_charge:                            1.0E-14
+ QS|                         eps_rho_gspace:                             1.0E-12
+ QS|                         eps_rho_rspace:                             1.0E-12
+ QS|                         eps_gvg_rspace:                             1.0E-06
+ QS|                         eps_ppl:                                    1.0E-02
+ QS|                         eps_ppnl:                                   1.0E-08
+
+ ADMM| Specific ADMM type specified                                         NONE
+ ADMM| Density matrix purification method                     MO diagonalization
+ ADMM| Orbital projection on ADMM basis
+ ADMM| eps_filter                                                0.000000000    
+ ADMM| Exchange functional in correction term                            (W)PBEX
+
+
+
+ ATOMIC KIND INFORMATION
+
+  1. Atomic kind: Mg                                    Number of atoms:       6
+
+     Orbital Basis Set                                     DZVP-MOLOPT-SR-GTH-q2
+
+       Number of orbital shell sets:                                           1
+       Number of orbital shells:                                               3
+       Number of primitive Cartesian functions:                                4
+       Number of Cartesian basis functions:                                    5
+       Number of spherical basis functions:                                    5
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    2s                1.459209       0.086625
+                                                         0.665192      -0.034952
+                                                         0.111685       0.013646
+                                                         0.039890       0.058523
+
+                          1       2    3s                1.459209      -0.145555
+                                                         0.665192      -0.164577
+                                                         0.111685       0.177873
+                                                         0.039890      -0.009323
+
+                          1       3    3px               1.459209      -0.107731
+                                                         0.665192       0.060033
+                                                         0.111685       0.080334
+                                                         0.039890       0.003588
+                          1       3    3py               1.459209      -0.107731
+                                                         0.665192       0.060033
+                                                         0.111685       0.080334
+                                                         0.039890       0.003588
+                          1       3    3pz               1.459209      -0.107731
+                                                         0.665192       0.060033
+                                                         0.111685       0.080334
+                                                         0.039890       0.003588
+
+     Auxiliary Fit Basis Set                                              cpFIT3
+
+       Number of orbital shell sets:                                           5
+       Number of orbital shells:                                               6
+       Number of primitive Cartesian functions:                                9
+       Number of Cartesian basis functions:                                   12
+       Number of spherical basis functions:                                   12
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    1s                0.075120       0.102265
+
+                          2       1    1s                0.819940       0.802466
+                                                         2.392760      -1.219414
+                                                        19.716310       5.025550
+
+                          2       2    2s                0.819940       0.403106
+                                                         2.392760       0.556153
+                                                        19.716310      -0.285651
+
+                          3       1    1px               0.707310       0.924597
+                          3       1    1py               0.707310       0.924597
+                          3       1    1pz               0.707310       0.924597
+
+                          4       1    1px               2.295810       2.553185
+                                                         7.216630       6.581243
+                                                        23.098780       8.366428
+                          4       1    1py               2.295810       2.553185
+                                                         7.216630       6.581243
+                                                        23.098780       8.366428
+                          4       1    1pz               2.295810       2.553185
+                                                         7.216630       6.581243
+                                                        23.098780       8.366428
+
+                          5       1    1px               0.135000       0.116643
+                          5       1    1py               0.135000       0.116643
+                          5       1    1pz               0.135000       0.116643
+
+       Atomic covalent radius [Angstrom]:                                  1.360
+
+       Atomic van der Waals radius [Angstrom]:                             1.730
+
+     GTH Potential information for                                    GTH-PBE-q2
+
+       Description:                       Goedecker-Teter-Hutter pseudopotential
+                                           Goedecker et al., PRB 54, 1703 (1996)
+                                          Hartwigsen et al., PRB 58, 3641 (1998)
+                                                      Krack, TCA 114, 145 (2005)
+
+       Gaussian exponent of the core charge distribution:               1.502029
+       Electronic configuration (s p d ...):                                   2
+
+       Parameters of the local part of the GTH pseudopotential:
+
+                          rloc        C1          C2          C3          C4
+                        0.576960   -2.690407
+
+       Parameters of the non-local part of the GTH pseudopotential:
+
+                   l      r(l)      h(i,j,l)
+
+                   0    0.593924    3.503211   -0.716772
+                                   -0.716772    0.925348
+                   1    0.707157    0.831158
+
+  2. Atomic kind: H                                     Number of atoms:      12
+
+     Orbital Basis Set                                           DZVP-MOLOPT-GTH
+
+       Number of orbital shell sets:                                           1
+       Number of orbital shells:                                               3
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                    5
+       Number of spherical basis functions:                                    5
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    2s               11.478000       0.129129
+                                                         3.700759       0.177012
+                                                         1.446884       0.141285
+                                                         0.716815       0.245670
+                                                         0.247919       0.094768
+                                                         0.066918       0.004062
+                                                         0.021708      -0.000053
+
+                          1       2    3s               11.478000      -0.079256
+                                                         3.700759      -0.152992
+                                                         1.446884       0.015066
+                                                         0.716815      -0.331234
+                                                         0.247919       0.210690
+                                                         0.066918       0.058630
+                                                         0.021708      -0.003429
+
+                          1       3    3px              11.478000       0.325290
+                                                         3.700759       0.187466
+                                                         1.446884       0.443300
+                                                         0.716815       0.267738
+                                                         0.247919       0.088285
+                                                         0.066918       0.019092
+                                                         0.021708       0.000629
+                          1       3    3py              11.478000       0.325290
+                                                         3.700759       0.187466
+                                                         1.446884       0.443300
+                                                         0.716815       0.267738
+                                                         0.247919       0.088285
+                                                         0.066918       0.019092
+                                                         0.021708       0.000629
+                          1       3    3pz              11.478000       0.325290
+                                                         3.700759       0.187466
+                                                         1.446884       0.443300
+                                                         0.716815       0.267738
+                                                         0.247919       0.088285
+                                                         0.066918       0.019092
+                                                         0.021708       0.000629
+
+     Auxiliary Fit Basis Set                                              cpFIT3
+
+       Number of orbital shell sets:                                           3
+       Number of orbital shells:                                               3
+       Number of primitive Cartesian functions:                                4
+       Number of Cartesian basis functions:                                    5
+       Number of spherical basis functions:                                    5
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    1s                0.113290       0.139173
+
+                          2       1    1s                0.551250       0.404894
+                                                         3.585030       0.334062
+
+                          3       1    1px               1.000000       1.425411
+                          3       1    1py               1.000000       1.425411
+                          3       1    1pz               1.000000       1.425411
+
+       Atomic covalent radius [Angstrom]:                                  0.320
+
+       Atomic van der Waals radius [Angstrom]:                             1.090
+
+     GTH Potential information for                                    GTH-PBE-q1
+
+       Description:                       Goedecker-Teter-Hutter pseudopotential
+                                           Goedecker et al., PRB 54, 1703 (1996)
+                                          Hartwigsen et al., PRB 58, 3641 (1998)
+                                                      Krack, TCA 114, 145 (2005)
+
+       Gaussian exponent of the core charge distribution:              12.500000
+       Electronic configuration (s p d ...):                                   1
+
+       Parameters of the local part of the GTH pseudopotential:
+
+                          rloc        C1          C2          C3          C4
+                        0.200000   -4.178900    0.724463
+
+  3. Atomic kind: C                                     Number of atoms:      37
+
+     Orbital Basis Set                                           DZVP-MOLOPT-GTH
+
+       Number of orbital shell sets:                                           1
+       Number of orbital shells:                                               5
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                   14
+       Number of spherical basis functions:                                   13
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    2s                6.132625      -0.263661
+                                                         2.625196      -0.231112
+                                                         1.045457       0.042712
+                                                         0.478316       0.306085
+                                                         0.178617       0.065483
+                                                         0.075145       0.000568
+                                                         0.030287       0.000417
+
+                          1       2    3s                6.132625       0.131937
+                                                         2.625196       0.414269
+                                                         1.045457      -0.593590
+                                                         0.478316       0.644922
+                                                         0.178617       0.069203
+                                                         0.075145      -0.145101
+                                                         0.030287       0.008247
+
+                          1       3    3px               6.132625       0.562677
+                                                         2.625196       0.633910
+                                                         1.045457       0.379157
+                                                         0.478316       0.235193
+                                                         0.178617       0.052379
+                                                         0.075145       0.003677
+                                                         0.030287       0.000105
+                          1       3    3py               6.132625       0.562677
+                                                         2.625196       0.633910
+                                                         1.045457       0.379157
+                                                         0.478316       0.235193
+                                                         0.178617       0.052379
+                                                         0.075145       0.003677
+                                                         0.030287       0.000105
+                          1       3    3pz               6.132625       0.562677
+                                                         2.625196       0.633910
+                                                         1.045457       0.379157
+                                                         0.478316       0.235193
+                                                         0.178617       0.052379
+                                                         0.075145       0.003677
+                                                         0.030287       0.000105
+
+                          1       4    4px               6.132625      -0.472364
+                                                         2.625196      -0.221326
+                                                         1.045457      -0.481781
+                                                         0.478316       0.135466
+                                                         0.178617       0.072281
+                                                         0.075145       0.024920
+                                                         0.030287       0.002706
+                          1       4    4py               6.132625      -0.472364
+                                                         2.625196      -0.221326
+                                                         1.045457      -0.481781
+                                                         0.478316       0.135466
+                                                         0.178617       0.072281
+                                                         0.075145       0.024920
+                                                         0.030287       0.002706
+                          1       4    4pz               6.132625      -0.472364
+                                                         2.625196      -0.221326
+                                                         1.045457      -0.481781
+                                                         0.478316       0.135466
+                                                         0.178617       0.072281
+                                                         0.075145       0.024920
+                                                         0.030287       0.002706
+
+                          1       5    4dx2              6.132625       0.874783
+                                                         2.625196       0.375772
+                                                         1.045457       0.653959
+                                                         0.478316       0.191007
+                                                         0.178617       0.018656
+                                                         0.075145       0.003649
+                                                         0.030287      -0.000011
+                          1       5    4dxy              6.132625       1.515169
+                                                         2.625196       0.650856
+                                                         1.045457       1.132690
+                                                         0.478316       0.330834
+                                                         0.178617       0.032314
+                                                         0.075145       0.006321
+                                                         0.030287      -0.000019
+                          1       5    4dxz              6.132625       1.515169
+                                                         2.625196       0.650856
+                                                         1.045457       1.132690
+                                                         0.478316       0.330834
+                                                         0.178617       0.032314
+                                                         0.075145       0.006321
+                                                         0.030287      -0.000019
+                          1       5    4dy2              6.132625       0.874783
+                                                         2.625196       0.375772
+                                                         1.045457       0.653959
+                                                         0.478316       0.191007
+                                                         0.178617       0.018656
+                                                         0.075145       0.003649
+                                                         0.030287      -0.000011
+                          1       5    4dyz              6.132625       1.515169
+                                                         2.625196       0.650856
+                                                         1.045457       1.132690
+                                                         0.478316       0.330834
+                                                         0.178617       0.032314
+                                                         0.075145       0.006321
+                                                         0.030287      -0.000019
+                          1       5    4dz2              6.132625       0.874783
+                                                         2.625196       0.375772
+                                                         1.045457       0.653959
+                                                         0.478316       0.191007
+                                                         0.178617       0.018656
+                                                         0.075145       0.003649
+                                                         0.030287      -0.000011
+
+     Auxiliary Fit Basis Set                                              cpFIT3
+
+       Number of orbital shell sets:                                           5
+       Number of orbital shells:                                               5
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                   14
+       Number of spherical basis functions:                                   13
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    1s                0.143490       0.166160
+
+                          2       1    1s                0.450840      -0.425355
+                                                         4.420950       0.542512
+
+                          3       1    1px               0.152150       0.135450
+                          3       1    1py               0.152150       0.135450
+                          3       1    1pz               0.152150       0.135450
+
+                          4       1    1px               0.670820       0.723906
+                                                         3.053900       1.526621
+                          4       1    1py               0.670820       0.723906
+                                                         3.053900       1.526621
+                          4       1    1pz               0.670820       0.723906
+                                                         3.053900       1.526621
+
+                          5       1    1dx2              0.800000       1.113825
+                          5       1    1dxy              0.800000       1.929201
+                          5       1    1dxz              0.800000       1.929201
+                          5       1    1dy2              0.800000       1.113825
+                          5       1    1dyz              0.800000       1.929201
+                          5       1    1dz2              0.800000       1.113825
+
+       Atomic covalent radius [Angstrom]:                                  0.770
+
+       Atomic van der Waals radius [Angstrom]:                             1.700
+
+     GTH Potential information for                                    GTH-PBE-q4
+
+       Description:                       Goedecker-Teter-Hutter pseudopotential
+                                           Goedecker et al., PRB 54, 1703 (1996)
+                                          Hartwigsen et al., PRB 58, 3641 (1998)
+                                                      Krack, TCA 114, 145 (2005)
+
+       Gaussian exponent of the core charge distribution:               4.364419
+       Electronic configuration (s p d ...):                               2   2
+
+       Parameters of the local part of the GTH pseudopotential:
+
+                          rloc        C1          C2          C3          C4
+                        0.338471   -8.803674    1.339211
+
+       Parameters of the non-local part of the GTH pseudopotential:
+
+                   l      r(l)      h(i,j,l)
+
+                   0    0.302576    9.622487
+                   1    0.291507
+
+  4. Atomic kind: O                                     Number of atoms:      20
+
+     Orbital Basis Set                                           DZVP-MOLOPT-GTH
+
+       Number of orbital shell sets:                                           1
+       Number of orbital shells:                                               5
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                   14
+       Number of spherical basis functions:                                   13
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    2s               12.015955      -0.284499
+                                                         5.108150      -0.322498
+                                                         2.048398       0.148191
+                                                         0.832382       0.295475
+                                                         0.352316       0.150829
+                                                         0.142977       0.015788
+                                                         0.046761      -0.000019
+
+                          1       2    3s               12.015955       0.725622
+                                                         5.108150       0.644384
+                                                         2.048398      -0.157350
+                                                         0.832382      -0.853528
+                                                         0.352316       0.146068
+                                                         0.142977       0.153978
+                                                         0.046761       0.000658
+
+                          1       3    3px              12.015955       1.192141
+                                                         5.108150       1.354170
+                                                         2.048398       0.897267
+                                                         0.832382       0.408839
+                                                         0.352316       0.116648
+                                                         0.142977       0.022184
+                                                         0.046761       0.000308
+                          1       3    3py              12.015955       1.192141
+                                                         5.108150       1.354170
+                                                         2.048398       0.897267
+                                                         0.832382       0.408839
+                                                         0.352316       0.116648
+                                                         0.142977       0.022184
+                                                         0.046761       0.000308
+                          1       3    3pz              12.015955       1.192141
+                                                         5.108150       1.354170
+                                                         2.048398       0.897267
+                                                         0.832382       0.408839
+                                                         0.352316       0.116648
+                                                         0.142977       0.022184
+                                                         0.046761       0.000308
+
+                          1       4    4px              12.015955      -1.062381
+                                                         5.108150      -1.285791
+                                                         2.048398      -0.727000
+                                                         0.832382      -0.522764
+                                                         0.352316       0.182681
+                                                         0.142977       0.087560
+                                                         0.046761       0.000981
+                          1       4    4py              12.015955      -1.062381
+                                                         5.108150      -1.285791
+                                                         2.048398      -0.727000
+                                                         0.832382      -0.522764
+                                                         0.352316       0.182681
+                                                         0.142977       0.087560
+                                                         0.046761       0.000981
+                          1       4    4pz              12.015955      -1.062381
+                                                         5.108150      -1.285791
+                                                         2.048398      -0.727000
+                                                         0.832382      -0.522764
+                                                         0.352316       0.182681
+                                                         0.142977       0.087560
+                                                         0.046761       0.000981
+
+                          1       5    4dx2             12.015955       1.125955
+                                                         5.108150       1.160468
+                                                         2.048398       0.999335
+                                                         0.832382       0.756334
+                                                         0.352316       0.048604
+                                                         0.142977       0.010378
+                                                         0.046761      -0.000027
+                          1       5    4dxy             12.015955       1.950212
+                                                         5.108150       2.009990
+                                                         2.048398       1.730899
+                                                         0.832382       1.310009
+                                                         0.352316       0.084185
+                                                         0.142977       0.017974
+                                                         0.046761      -0.000046
+                          1       5    4dxz             12.015955       1.950212
+                                                         5.108150       2.009990
+                                                         2.048398       1.730899
+                                                         0.832382       1.310009
+                                                         0.352316       0.084185
+                                                         0.142977       0.017974
+                                                         0.046761      -0.000046
+                          1       5    4dy2             12.015955       1.125955
+                                                         5.108150       1.160468
+                                                         2.048398       0.999335
+                                                         0.832382       0.756334
+                                                         0.352316       0.048604
+                                                         0.142977       0.010378
+                                                         0.046761      -0.000027
+                          1       5    4dyz             12.015955       1.950212
+                                                         5.108150       2.009990
+                                                         2.048398       1.730899
+                                                         0.832382       1.310009
+                                                         0.352316       0.084185
+                                                         0.142977       0.017974
+                                                         0.046761      -0.000046
+                          1       5    4dz2             12.015955       1.125955
+                                                         5.108150       1.160468
+                                                         2.048398       0.999335
+                                                         0.832382       0.756334
+                                                         0.352316       0.048604
+                                                         0.142977       0.010378
+                                                         0.046761      -0.000027
+
+     Auxiliary Fit Basis Set                                              cpFIT3
+
+       Number of orbital shell sets:                                           5
+       Number of orbital shells:                                               5
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                   14
+       Number of spherical basis functions:                                   13
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    1s                0.270610       0.267404
+
+                          2       1    1s                0.884930       0.707256
+                                                         8.504090      -0.906597
+
+                          3       1    1px               0.310400       0.330250
+                          3       1    1py               0.310400       0.330250
+                          3       1    1pz               0.310400       0.330250
+
+                          4       1    1px               1.382560       1.756990
+                                                         6.082640       3.818529
+                          4       1    1py               1.382560       1.756990
+                                                         6.082640       3.818529
+                          4       1    1pz               1.382560       1.756990
+                                                         6.082640       3.818529
+
+                          5       1    1dx2              1.000000       1.645923
+                          5       1    1dxy              1.000000       2.850822
+                          5       1    1dxz              1.000000       2.850822
+                          5       1    1dy2              1.000000       1.645923
+                          5       1    1dyz              1.000000       2.850822
+                          5       1    1dz2              1.000000       1.645923
+
+       Atomic covalent radius [Angstrom]:                                  0.730
+
+       Atomic van der Waals radius [Angstrom]:                             1.520
+
+     GTH Potential information for                                    GTH-PBE-q6
+
+       Description:                       Goedecker-Teter-Hutter pseudopotential
+                                           Goedecker et al., PRB 54, 1703 (1996)
+                                          Hartwigsen et al., PRB 58, 3641 (1998)
+                                                      Krack, TCA 114, 145 (2005)
+
+       Gaussian exponent of the core charge distribution:               8.360253
+       Electronic configuration (s p d ...):                               2   4
+
+       Parameters of the local part of the GTH pseudopotential:
+
+                          rloc        C1          C2          C3          C4
+                        0.244554  -16.667215    2.487311
+
+       Parameters of the non-local part of the GTH pseudopotential:
+
+                   l      r(l)      h(i,j,l)
+
+                   0    0.220956   18.337458
+                   1    0.211332
+
+
+ MOLECULE KIND INFORMATION
+
+
+ All atoms are their own molecule, skipping detailed information
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   4
+                             - Atoms:                                         75
+                             - Shell sets:                                    75
+                             - Shells:                                       339
+                             - Primitive Cartesian functions:                507
+                             - Cartesian basis functions:                    888
+                             - Spherical basis functions:                    831
+
+  Maximum angular momentum of- Orbital basis functions:                        2
+                             - Local part of the GTH pseudopotential:          2
+                             - Non-local part of the GTH pseudopotential:      2
+
+  AUX_FIT ADMM-Basis: 
+  Total number of            - Shell sets:                                   351
+                             - Shells:                                       357
+                             - Primitive Cartesian functions:                501
+                             - Cartesian basis functions:                    930
+                             - Spherical basis functions:                    873
+                               Maximum angular momentum                        2
+
+
+ MODULE QUICKSTEP: ATOMIC COORDINATES IN ANGSTROM
+
+   Atom Kind Element         X             Y             Z       Z(eff)     Mass
+      1    1 Mg   12      2.169938      8.573770      5.439005   2.0000  24.3050
+      2    1 Mg   12     -0.111266     10.320664      4.725693   2.0000  24.3050
+      3    1 Mg   12     -2.400600     10.065295      6.578759   2.0000  24.3050
+      4    1 Mg   12      0.084844      1.068399     11.314163   2.0000  24.3050
+      5    1 Mg   12      2.401664     -0.694766     12.001605   2.0000  24.3050
+      6    1 Mg   12      4.704912     -0.448771     10.139902   2.0000  24.3050
+      7    2 H     1      0.022683      8.978850      1.490135   1.0000   1.0079
+      8    2 H     1     -2.254553     13.551395      7.015987   1.0000   1.0079
+      9    2 H     1      2.323265      6.456595      8.243021   1.0000   1.0079
+     10    2 H     1      4.792163     10.343700      1.004174   1.0000   1.0079
+     11    2 H     1      2.513163     13.278586      8.446415   1.0000   1.0079
+     12    2 H     1      0.216594      5.353230      7.291196   1.0000   1.0079
+     13    2 H     1      2.257268      0.662106     15.244314   1.0000   1.0079
+     14    2 H     1      4.558158     -3.909038      9.720392   1.0000   1.0079
+     15    2 H     1     -0.028138      3.163188      8.490867   1.0000   1.0079
+     16    2 H     1     -2.513053     -0.698452     15.729490   1.0000   1.0079
+     17    2 H     1     -0.205059     -3.639263      8.275556   1.0000   1.0079
+     18    2 H     1      2.084966      4.270858      9.461671   1.0000   1.0079
+     19    3 C     6      1.830371      9.454279      2.515397   4.0000  12.0107
+     20    3 C     6     -0.451638     12.418055      6.922966   4.0000  12.0107
+     21    3 C     6      4.125221      7.106024      7.305375   4.0000  12.0107
+     22    3 C     6      1.063902      9.283228      1.370469   4.0000  12.0107
+     23    3 C     6     -1.213616     13.498975      7.339637   4.0000  12.0107
+     24    3 C     6      3.364274      6.202989      8.035284   4.0000  12.0107
+     25    3 C     6      1.596410      9.476903      0.075649   4.0000  12.0107
+     26    3 C     6     -0.678698     14.519845      8.155873   4.0000  12.0107
+     27    3 C     6      3.897383      4.979766      8.506335   4.0000  12.0107
+     28    3 C     6      0.678349      0.184822     16.660368   4.0000  12.0107
+     29    3 C     6      2.986066     -4.881299      8.574976   4.0000  12.0107
+     30    3 C     6     -1.597494      4.647516      8.244938   4.0000  12.0107
+     31    3 C     6      3.745217     10.045262      1.087089   4.0000  12.0107
+     32    3 C     6      1.466782     13.359083      8.145972   4.0000  12.0107
+     33    3 C     6     -0.829878      5.572695      7.510918   4.0000  12.0107
+     34    3 C     6      3.219239      9.844863      2.357339   4.0000  12.0107
+     35    3 C     6      0.936679     12.359241      7.339917   4.0000  12.0107
+     36    3 C     6     -1.359853      6.770120      7.045964   4.0000  12.0107
+     37    3 C     6      4.130906     10.056307      3.510371   4.0000  12.0107
+     38    3 C     6      1.846719     11.254425      6.953540   4.0000  12.0107
+     39    3 C     6     -0.446762      7.649036      6.275504   4.0000  12.0107
+     40    3 C     6      1.213167      0.366904     15.365024   4.0000  12.0107
+     41    3 C     6      3.518163     -3.859423      9.393125   4.0000  12.0107
+     42    3 C     6     -1.067026      3.420658      8.704135   4.0000  12.0107
+     43    3 C     6      0.455331      0.167597     14.218801   4.0000  12.0107
+     44    3 C     6      2.752537     -2.778893      9.806665   4.0000  12.0107
+     45    3 C     6     -1.830918      2.504160      9.415258   4.0000  12.0107
+     46    3 C     6     -0.935465     -0.220917     14.376006   4.0000  12.0107
+     47    3 C     6      1.367419     -2.718618      9.384027   4.0000  12.0107
+     48    3 C     6      3.656434      2.846340      9.690171   4.0000  12.0107
+     49    3 C     6     -1.467201     -0.395658     15.647460   4.0000  12.0107
+     50    3 C     6      0.839817     -3.719792      8.580238   4.0000  12.0107
+     51    3 C     6      3.131049      4.051837      9.238936   4.0000  12.0107
+     52    3 C     6     -1.840444     -0.462264     13.219291   4.0000  12.0107
+     53    3 C     6      0.451707     -1.612314      9.761123   4.0000  12.0107
+     54    3 C     6      2.743727      1.964838     10.462055   4.0000  12.0107
+     55    4 O     8     -1.552545     10.462379      3.323021   6.0000  15.9994
+     56    4 O     8      3.034525     11.218349      7.399030   6.0000  15.9994
+     57    4 O     8      0.733358      7.257399      6.012766   6.0000  15.9994
+     58    4 O     8      3.689575      9.802845      4.699732   6.0000  15.9994
+     59    4 O     8      1.409359     10.345498      6.143651   6.0000  15.9994
+     60    4 O     8     -0.871670      8.813132      5.898431   6.0000  15.9994
+     61    4 O     8      1.270053      9.249499      3.729442   6.0000  15.9994
+     62    4 O     8     -1.016690     11.467394      6.143695   6.0000  15.9994
+     63    4 O     8      3.566714      8.259577      6.865469   6.0000  15.9994
+     64    4 O     8      3.845011     -0.872440     13.412749   6.0000  15.9994
+     65    4 O     8     -0.728370     -1.589705      9.290126   6.0000  15.9994
+     66    4 O     8      1.561146      2.342954     10.727070   6.0000  15.9994
+     67    4 O     8     -1.391957     -0.230795     12.030009   6.0000  15.9994
+     68    4 O     8      0.873351     -0.703797     10.580134   6.0000  15.9994
+     69    4 O     8      3.177802      0.811095     10.848352   6.0000  15.9994
+     70    4 O     8      1.022861      0.342644     13.007180   6.0000  15.9994
+     71    4 O     8      3.308156     -1.824395     10.586536   6.0000  15.9994
+     72    4 O     8     -1.267703      1.343744      9.814391   6.0000  15.9994
+     73    3 C     6     -0.912528      3.590901     13.222089   4.0000  12.0107
+     74    4 O     8     -1.041273      2.721385     12.434980   6.0000  15.9994
+     75    4 O     8     -0.807812      4.453724     13.998727   6.0000  15.9994
+
+
+
+ SCF PARAMETERS         Density guess:                                    ATOMIC
+                        --------------------------------------------------------
+                        max_scf:                                             100
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-06
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        --------------------------------------------------------
+                        Outer loop SCF in use 
+                        No variables optimised in outer loop
+                        eps_scf                                         1.00E-06
+                        max_scf                                               50
+                        No outer loop optimization
+                        step_size                                       5.00E-01
+
+ PW_GRID| Information for grid number                                          1
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                    225.0
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -45      44                Points:          90
+ PW_GRID|   Bounds   2           -128     127                Points:         256
+ PW_GRID|   Bounds   3           -128     127                Points:         256
+ PW_GRID| Volume element (a.u.^3)  0.2546E-02     Volume (a.u.^3)     15015.1053
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                          1474560.0     1474560     1474560
+ PW_GRID|   G-Rays                               16384.0       16384       16384
+ PW_GRID|   Real Space Points                  1474560.0     1507328     1441792
+
+ PW_GRID| Information for grid number                                          2
+ PW_GRID| Number of the reference grid                                         1
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                     75.0
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -27      26                Points:          54
+ PW_GRID|   Bounds   2            -72      71                Points:         144
+ PW_GRID|   Bounds   3            -72      71                Points:         144
+ PW_GRID| Volume element (a.u.^3)  0.1341E-01     Volume (a.u.^3)     15015.1053
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                           279936.0      279990      279882
+ PW_GRID|   G-Rays                                5184.0        5185        5183
+ PW_GRID|   Real Space Points                   279936.0      290304      269568
+
+ PW_GRID| Information for grid number                                          3
+ PW_GRID| Number of the reference grid                                         1
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                     25.0
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -15      14                Points:          30
+ PW_GRID|   Bounds   2            -45      44                Points:          90
+ PW_GRID|   Bounds   3            -45      44                Points:          90
+ PW_GRID| Volume element (a.u.^3)  0.6179E-01     Volume (a.u.^3)     15015.1053
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                            60750.0       60780       60720
+ PW_GRID|   G-Rays                                2025.0        2026        2024
+ PW_GRID|   Real Space Points                    60750.0       64800       56700
+
+ PW_GRID| Information for grid number                                          4
+ PW_GRID| Number of the reference grid                                         1
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                      8.3
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1             -9       8                Points:          18
+ PW_GRID|   Bounds   2            -24      23                Points:          48
+ PW_GRID|   Bounds   3            -24      23                Points:          48
+ PW_GRID| Volume element (a.u.^3)  0.3621         Volume (a.u.^3)     15015.1053
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                            10368.0       10386       10350
+ PW_GRID|   G-Rays                                 576.0         577         575
+ PW_GRID|   Real Space Points                    10368.0       11520        9216
+
+ POISSON| Solver                                                        PERIODIC
+ POISSON| Periodicity                                                        XYZ
+
+ RS_GRID| Information for grid number                                          1
+ RS_GRID|   Bounds   1            -45      44                Points:          90
+ RS_GRID|   Bounds   2           -128     127                Points:         256
+ RS_GRID|   Bounds   3           -128     127                Points:         256
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ RS_GRID| Information for grid number                                          2
+ RS_GRID|   Bounds   1            -27      26                Points:          54
+ RS_GRID|   Bounds   2            -72      71                Points:         144
+ RS_GRID|   Bounds   3            -72      71                Points:         144
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ RS_GRID| Information for grid number                                          3
+ RS_GRID|   Bounds   1            -15      14                Points:          30
+ RS_GRID|   Bounds   2            -45      44                Points:          90
+ RS_GRID|   Bounds   3            -45      44                Points:          90
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ RS_GRID| Information for grid number                                          4
+ RS_GRID|   Bounds   1             -9       8                Points:          18
+ RS_GRID|   Bounds   2            -24      23                Points:          48
+ RS_GRID|   Bounds   3            -24      23                Points:          48
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+
+  HFX_INFO| Replica ID:                                                        1
+  HFX_INFO| FRACTION:                                               0.2500000000
+  HFX_INFO| Interaction Potential:                                    SHORTRANGE
+  HFX_INFO| Omega:                                                  0.1100000000
+  HFX_INFO| Cutoff Radius [angstrom]:                              14.2786927855
+  HFX_INFO| EPS_SCHWARZ:                                                 1.0E-06
+  HFX_INFO| EPS_SCHWARZ_FORCES                                           1.0E-06
+  HFX_INFO| EPS_STORAGE_SCALING:                                         1.0E+00
+  HFX_INFO| NBINS:                                                            64
+  HFX_INFO| BLOCK_SIZE:                                                        2
+  HFX_INFO| NUMBER_OF_SHELLS:                                               AUTO
+  HFX_INFO| Number of periodic shells considered:                             -1
+  HFX_INFO| Number of periodic cells considered:                              71
+
+
+ Number of electrons:                                                        292
+ Number of occupied orbitals:                                                146
+ Number of molecular orbitals:                                               146
+
+ Number of orbital functions:                                                831
+ Number of independent orbital functions:                                    831
+
+ Extrapolation method: initial_guess
+
+ Atomic guess: The first density matrix is obtained in terms of atomic orbitals
+               and electronic configurations assigned to each atomic kind
+
+ Guess for atomic kind: Mg
+
+ Electronic structure
+    Total number of core electrons                                         10.00
+    Total number of valence electrons                                       2.00
+    Total number of electrons                                              12.00
+    Multiplicity                                                   not specified
+    S   [  2.00  2.00] 2.00
+    P   [  6.00]
+
+
+ *******************************************************************************
+                  Iteration          Convergence                     Energy [au]
+ *******************************************************************************
+                          1        0.188961E-01                  -0.763861448726
+                          2        0.858479E-04                  -0.764100940467
+                          3        0.615362E-07                  -0.764100945415
+
+ Energy components [Hartree]           Total Energy ::           -0.764100945415
+                                        Band Energy ::           -0.277585497393
+                                     Kinetic Energy ::            0.273320095833
+                                   Potential Energy ::           -1.037421041248
+                                      Virial (-V/T) ::            3.795626655571
+                                        Core Energy ::           -1.027273709923
+                                          XC Energy ::           -0.318998812702
+                                     Coulomb Energy ::            0.582171577210
+                       Total Pseudopotential Energy ::           -1.353418561008
+                       Local Pseudopotential Energy ::           -1.533677563568
+                    Nonlocal Pseudopotential Energy ::            0.180259002560
+                                        Confinement ::            0.528247552514
+
+ Orbital energies  State     L     Occupation   Energy[a.u.]          Energy[eV]
+
+                       1     0          2.000      -0.138793           -3.776743
+
+
+ Total Electron Density at R=0:                                         0.000075
+
+ Guess for atomic kind: H
+
+ Electronic structure
+    Total number of core electrons                                          0.00
+    Total number of valence electrons                                       1.00
+    Total number of electrons                                               1.00
+    Multiplicity                                                   not specified
+    S      1.00
+
+
+ *******************************************************************************
+                  Iteration          Convergence                     Energy [au]
+ *******************************************************************************
+                          1        0.437545E-02                  -0.424159432110
+                          2        0.531356E-03                  -0.424178438213
+                          3        0.259176E-06                  -0.424178722480
+
+ Energy components [Hartree]           Total Energy ::           -0.424178722480
+                                        Band Energy ::           -0.199015229016
+                                     Kinetic Energy ::            0.464007633961
+                                   Potential Energy ::           -0.888186356441
+                                      Virial (-V/T) ::            1.914163240935
+                                        Core Energy ::           -0.479160803564
+                                          XC Energy ::           -0.244352904054
+                                     Coulomb Energy ::            0.299334985138
+                       Total Pseudopotential Energy ::           -0.962295316385
+                       Local Pseudopotential Energy ::           -0.962295316385
+                    Nonlocal Pseudopotential Energy ::            0.000000000000
+                                        Confinement ::            0.191268788606
+
+ Orbital energies  State     L     Occupation   Energy[a.u.]          Energy[eV]
+
+                       1     0          1.000      -0.199015           -5.415480
+
+
+ Total Electron Density at R=0:                                         0.242907
+
+ Guess for atomic kind: C
+
+ Electronic structure
+    Total number of core electrons                                          2.00
+    Total number of valence electrons                                       4.00
+    Total number of electrons                                               6.00
+    Multiplicity                                                   not specified
+    S   [  2.00] 2.00
+    P      2.00
+
+
+ *******************************************************************************
+                  Iteration          Convergence                     Energy [au]
+ *******************************************************************************
+                          1        0.427148E-01                  -5.227811253113
+                          2        0.218489E-01                  -5.228672519307
+                          3        0.666851E-04                  -5.228969180638
+                          4        0.102221E-07                  -5.228969183366
+
+ Energy components [Hartree]           Total Energy ::           -5.228969183366
+                                        Band Energy ::           -1.112012594120
+                                     Kinetic Energy ::            3.667652954033
+                                   Potential Energy ::           -8.896622137400
+                                      Virial (-V/T) ::            2.425699009394
+                                        Core Energy ::           -8.354438099696
+                                          XC Energy ::           -1.430507543452
+                                     Coulomb Energy ::            4.555976459783
+                       Total Pseudopotential Energy ::          -12.054077133824
+                       Local Pseudopotential Energy ::          -12.576063923110
+                    Nonlocal Pseudopotential Energy ::            0.521986789286
+                                        Confinement ::            0.319860800937
+
+ Orbital energies  State     L     Occupation   Energy[a.u.]          Energy[eV]
+
+                       1     0          2.000      -0.418938          -11.399891
+
+                       1     1          2.000      -0.137068           -3.729809
+
+
+ Total Electron Density at R=0:                                         0.015856
+
+ Guess for atomic kind: O
+
+ Electronic structure
+    Total number of core electrons                                          2.00
+    Total number of valence electrons                                       6.00
+    Total number of electrons                                               8.00
+    Multiplicity                                                   not specified
+    S   [  2.00] 2.00
+    P      4.00
+
+
+ *******************************************************************************
+                  Iteration          Convergence                     Energy [au]
+ *******************************************************************************
+                          1        0.708315                     -15.576645311500
+                          2        0.608879                     -15.587933561584
+                          3        0.102828E-01                 -15.656849565404
+                          4        0.113889E-02                 -15.656866888140
+                          5        0.434197E-03                 -15.656867072159
+                          6        0.263771E-03                 -15.656867091904
+                          7        0.478536E-06                 -15.656867103452
+
+ Energy components [Hartree]           Total Energy ::          -15.656867103452
+                                        Band Energy ::           -3.000198112285
+                                     Kinetic Energy ::           11.759971203220
+                                   Potential Energy ::          -27.416838306672
+                                      Virial (-V/T) ::            2.331369510426
+                                        Core Energy ::          -26.140716385623
+                                          XC Energy ::           -3.154051012914
+                                     Coulomb Energy ::           13.637900295084
+                       Total Pseudopotential Energy ::          -37.935781716540
+                       Local Pseudopotential Energy ::          -39.218907440693
+                    Nonlocal Pseudopotential Energy ::            1.283125724153
+                                        Confinement ::            0.350941276976
+
+ Orbital energies  State     L     Occupation   Energy[a.u.]          Energy[eV]
+
+                       1     0          2.000      -0.864471          -23.523463
+
+                       1     1          4.000      -0.317814           -8.648154
+
+
+ Total Electron Density at R=0:                                         0.000068
+ Re-scaling the density matrix to get the right number of electrons
+                  # Electrons              Trace(P)               Scaling factor
+                          292               292.095                        1.000
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  HFX_MEM_INFO| Est. max. program size before HFX [MiB]:                    2088
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+
+ *** WARNING in hfx_energy_potential.F:587 :: The Kohn Sham matrix is not ***
+ *** 100% occupied. This may result in incorrect Hartree-Fock results.    ***
+ *** Setting MIN_PAIR_LIST_RADIUS to -1 in the QS section ensures a fully ***
+ *** occupied KS matrix. For more information see FAQ:                    ***
+ *** https://www.cp2k.org/faq:hfx_eps_warning                             ***
+
+ POWELL| Error in trust region
+ POWELL| Error in trust region
+  HFX_MEM_INFO| Number of cart. primitive ERI's calculated:          75583297516
+  HFX_MEM_INFO| Number of sph. ERI's calculated:                      3099651042
+  HFX_MEM_INFO| Number of sph. ERI's stored in-core:                  2335668667
+  HFX_MEM_INFO| Number of sph. ERI's stored on disk:                           0
+  HFX_MEM_INFO| Number of sph. ERI's calculated on the fly:                    0
+  HFX_MEM_INFO| Total memory consumption ERI's RAM [MiB]:                   1116
+  HFX_MEM_INFO| Whereof max-vals [MiB]:                                       68
+  HFX_MEM_INFO| Total compression factor ERI's RAM:                        15.98
+  HFX_MEM_INFO| Total memory consumption ERI's disk [MiB]:                     0
+  HFX_MEM_INFO| Total compression factor ERI's disk:                        0.00
+  HFX_MEM_INFO| Size of density/Fock matrix [MiB]:                             4
+  HFX_MEM_INFO| Size of buffers [MiB]:                                         1
+  HFX_MEM_INFO| Number of periodic image cells considered:                    71
+  HFX_MEM_INFO| Est. max. program size after HFX  [MiB]:                    2412
+
+     1 OT DIIS     0.80E-01  156.5     0.04353628      -512.7515538400 -5.13E+02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01    9.4     0.04814760      -525.2583506481 -1.25E+01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01    9.6     0.03490431      -530.4112444084 -5.15E+00
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01    9.1     0.02267609      -536.6739594929 -6.26E+00
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     5 OT DIIS     0.80E-01    9.2     0.01382226      -540.5973181794 -3.92E+00
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     6 OT DIIS     0.80E-01    9.2     0.00920327      -541.9464966447 -1.35E+00
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     7 OT DIIS     0.80E-01    9.2     0.00615861      -542.8466724669 -9.00E-01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     8 OT DIIS     0.80E-01    9.0     0.00500533      -543.2118140646 -3.65E-01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     9 OT DIIS     0.80E-01    8.9     0.00370020      -543.4840794515 -2.72E-01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    10 OT DIIS     0.80E-01    8.9     0.00300842      -543.6462220704 -1.62E-01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    11 OT DIIS     0.80E-01    8.9     0.00253498      -543.7731784960 -1.27E-01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    12 OT DIIS     0.80E-01    9.0     0.00205273      -543.8791563105 -1.06E-01
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    13 OT DIIS     0.80E-01    9.1     0.00177747      -543.9613408215 -8.22E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    14 OT DIIS     0.80E-01    9.2     0.00141361      -544.0283519664 -6.70E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    15 OT DIIS     0.80E-01    9.2     0.00116825      -544.0777485009 -4.94E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    16 OT DIIS     0.80E-01    9.2     0.00098766      -544.1102853175 -3.25E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    17 OT DIIS     0.80E-01    9.2     0.00080923      -544.1354869240 -2.52E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    18 OT DIIS     0.80E-01    9.0     0.00069670      -544.1534830960 -1.80E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    19 OT DIIS     0.80E-01    8.9     0.00058805      -544.1665297376 -1.30E-02
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    20 OT DIIS     0.80E-01    8.9     0.00049120      -544.1763030256 -9.77E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    21 OT DIIS     0.80E-01    8.8     0.00042901      -544.1836497257 -7.35E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    22 OT DIIS     0.80E-01    8.9     0.00038291      -544.1887528823 -5.10E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    23 OT DIIS     0.80E-01    8.9     0.00033298      -544.1932629214 -4.51E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    24 OT DIIS     0.80E-01    9.1     0.00030175      -544.1971612184 -3.90E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    25 OT DIIS     0.80E-01    9.2     0.00026428      -544.2007977577 -3.64E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    26 OT DIIS     0.80E-01    9.2     0.00024094      -544.2030566355 -2.26E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    27 OT DIIS     0.80E-01    9.1     0.00022420      -544.2049224923 -1.87E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    28 OT DIIS     0.80E-01    9.0     0.00020605      -544.2067572023 -1.83E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    29 OT DIIS     0.80E-01    8.9     0.00018844      -544.2084068172 -1.65E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    30 OT DIIS     0.80E-01    8.9     0.00017603      -544.2098817191 -1.47E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    31 OT DIIS     0.80E-01    8.9     0.00016413      -544.2109505110 -1.07E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    32 OT DIIS     0.80E-01    9.0     0.00015117      -544.2122850952 -1.33E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    33 OT DIIS     0.80E-01    9.0     0.00014145      -544.2132934054 -1.01E-03
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    34 OT DIIS     0.80E-01    9.0     0.00013242      -544.2141824694 -8.89E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    35 OT DIIS     0.80E-01    9.0     0.00012359      -544.2150502816 -8.68E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    36 OT DIIS     0.80E-01    9.0     0.00011576      -544.2157981047 -7.48E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    37 OT DIIS     0.80E-01    9.0     0.00010897      -544.2163052753 -5.07E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    38 OT DIIS     0.80E-01    9.0     0.00010217      -544.2168730040 -5.68E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    39 OT DIIS     0.80E-01    9.0     0.00009610      -544.2174103294 -5.37E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    40 OT DIIS     0.80E-01    9.0     0.00009068      -544.2178099106 -4.00E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    41 OT DIIS     0.80E-01    8.8     0.00008613      -544.2181786834 -3.69E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    42 OT DIIS     0.80E-01    9.0     0.00008233      -544.2184940449 -3.15E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    43 OT DIIS     0.80E-01    9.0     0.00007901      -544.2187547495 -2.61E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    44 OT DIIS     0.80E-01    9.0     0.00007566      -544.2190320202 -2.77E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    45 OT DIIS     0.80E-01    9.1     0.00007277      -544.2192812590 -2.49E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    46 OT DIIS     0.80E-01    9.1     0.00006940      -544.2195353392 -2.54E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    47 OT DIIS     0.80E-01    9.0     0.00006648      -544.2197637106 -2.28E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    48 OT DIIS     0.80E-01    9.0     0.00006376      -544.2199746518 -2.11E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    49 OT DIIS     0.80E-01    9.0     0.00006150      -544.2201544089 -1.80E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    50 OT DIIS     0.80E-01    8.9     0.00005939      -544.2203374900 -1.83E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    51 OT DIIS     0.80E-01    9.0     0.00005751      -544.2204888426 -1.51E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    52 OT DIIS     0.80E-01    9.0     0.00005542      -544.2206555616 -1.67E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    53 OT DIIS     0.80E-01    8.9     0.00005357      -544.2208022757 -1.47E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    54 OT DIIS     0.80E-01    8.9     0.00005155      -544.2209528352 -1.51E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    55 OT DIIS     0.80E-01    9.1     0.00004967      -544.2210887362 -1.36E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    56 OT DIIS     0.80E-01    9.0     0.00004769      -544.2212222271 -1.33E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    57 OT DIIS     0.80E-01    9.1     0.00004597      -544.2213413635 -1.19E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    58 OT DIIS     0.80E-01    9.0     0.00004445      -544.2214453522 -1.04E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    59 OT DIIS     0.80E-01    9.0     0.00004314      -544.2215330692 -8.77E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    60 OT DIIS     0.80E-01    9.0     0.00004171      -544.2216229716 -8.99E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    61 OT DIIS     0.80E-01    8.8     0.00004048      -544.2217027250 -7.98E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    62 OT DIIS     0.80E-01    9.0     0.00003923      -544.2217768071 -7.41E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    63 OT DIIS     0.80E-01    9.0     0.00003807      -544.2218424733 -6.57E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    64 OT DIIS     0.80E-01    9.0     0.00003687      -544.2219101096 -6.76E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    65 OT DIIS     0.80E-01    9.0     0.00003581      -544.2219701196 -6.00E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    66 OT DIIS     0.80E-01    9.0     0.00003489      -544.2220224265 -5.23E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    67 OT DIIS     0.80E-01    9.1     0.00003411      -544.2220670953 -4.47E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    68 OT DIIS     0.80E-01    9.1     0.00003327      -544.2221145144 -4.74E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    69 OT DIIS     0.80E-01    9.0     0.00003253      -544.2221577374 -4.32E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    70 OT DIIS     0.80E-01    9.0     0.00003177      -544.2222014863 -4.37E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    71 OT DIIS     0.80E-01    9.0     0.00003106      -544.2222400029 -3.85E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    72 OT DIIS     0.80E-01    9.0     0.00003029      -544.2222812544 -4.13E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    73 OT DIIS     0.80E-01    9.0     0.00002956      -544.2223218490 -4.06E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    74 OT DIIS     0.80E-01    8.9     0.00002892      -544.2223583117 -3.65E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    75 OT DIIS     0.80E-01    9.0     0.00002832      -544.2223915559 -3.32E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    76 OT DIIS     0.80E-01    9.0     0.00002766      -544.2224279735 -3.64E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    77 OT DIIS     0.80E-01    9.1     0.00002708      -544.2224605257 -3.26E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    78 OT DIIS     0.80E-01    9.0     0.00002645      -544.2224944840 -3.40E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    79 OT DIIS     0.80E-01    9.0     0.00002585      -544.2225256207 -3.11E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    80 OT DIIS     0.80E-01    9.0     0.00002518      -544.2225587990 -3.32E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    81 OT DIIS     0.80E-01    8.8     0.00002454      -544.2225900108 -3.12E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    82 OT DIIS     0.80E-01    9.0     0.00002397      -544.2226179403 -2.79E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    83 OT DIIS     0.80E-01    8.9     0.00002347      -544.2226416624 -2.37E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    84 OT DIIS     0.80E-01    9.0     0.00002293      -544.2226677059 -2.60E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    85 OT DIIS     0.80E-01    9.0     0.00002245      -544.2226902494 -2.25E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    86 OT DIIS     0.80E-01    9.0     0.00002194      -544.2227131106 -2.29E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    87 OT DIIS     0.80E-01    9.0     0.00002149      -544.2227328153 -1.97E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    88 OT DIIS     0.80E-01    9.0     0.00002100      -544.2227529716 -2.02E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    89 OT DIIS     0.80E-01    9.0     0.00002054      -544.2227719164 -1.89E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    90 OT DIIS     0.80E-01    9.0     0.00002014      -544.2227890979 -1.72E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    91 OT DIIS     0.80E-01    9.0     0.00001979      -544.2228033124 -1.42E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    92 OT DIIS     0.80E-01    9.5     0.00001942      -544.2228187964 -1.55E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    93 OT DIIS     0.80E-01    9.0     0.00001910      -544.2228324725 -1.37E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    94 OT DIIS     0.80E-01    9.0     0.00001876      -544.2228468430 -1.44E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    95 OT DIIS     0.80E-01    9.1     0.00001844      -544.2228602298 -1.34E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    96 OT DIIS     0.80E-01    9.0     0.00001808      -544.2228744998 -1.43E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    97 OT DIIS     0.80E-01    9.1     0.00001774      -544.2228879323 -1.34E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    98 OT DIIS     0.80E-01    8.9     0.00001743      -544.2229010627 -1.31E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    99 OT DIIS     0.80E-01    8.9     0.00001716      -544.2229124069 -1.13E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+   100 OT DIIS     0.80E-01    8.9     0.00001685      -544.2229251310 -1.27E-05
+
+  Leaving inner SCF loop after reaching   100 steps.
+
+
+  Electronic density on regular grids:       -291.9999999977        0.0000000023
+  Core density on regular grids:              291.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000021
+  Total charge density g-space grids:           0.0000000021
+
+  Overlap energy of the core charge distribution:               0.00001263861690
+  Self energy of the core charge distribution:              -1352.57951125589489
+  Core Hamiltonian energy:                                    400.98188592851591
+  Hartree energy:                                             549.73401935254788
+  Exchange-correlation energy:                               -113.95702448473385
+  Hartree-Fock Exchange energy:                               -28.31687197710070
+  Dispersion energy:                                           -0.08543533295260
+
+  Total energy:                                              -544.22292513100138
+
+  outer SCF iter =    1 RMS gradient =   0.17E-04 energy =       -544.2229251310
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   18.1     0.00019800      -544.2229369242 -1.18E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01    8.9     0.00009903      -544.2231954634 -2.59E-04
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01    9.0     0.00009746      -544.2232551553 -5.97E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01    8.9     0.00005448      -544.2232793608 -2.42E-05
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     5 OT DIIS     0.80E-01    8.9     0.00002675      -544.2232879125 -8.55E-06
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     6 OT DIIS     0.80E-01    9.6     0.00001625      -544.2232904280 -2.52E-06
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     7 OT DIIS     0.80E-01    9.0     0.00000925      -544.2232912393 -8.11E-07
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     8 OT DIIS     0.80E-01    9.0     0.00000463      -544.2232915353 -2.96E-07
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     9 OT DIIS     0.80E-01    9.0     0.00000305      -544.2232916164 -8.11E-08
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    10 OT DIIS     0.80E-01    8.9     0.00000193      -544.2232916384 -2.19E-08
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    11 OT DIIS     0.80E-01    8.9     0.00000111      -544.2232916497 -1.14E-08
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+    12 OT DIIS     0.80E-01    8.9     0.00000084      -544.2232916528 -3.08E-09
+
+  *** SCF run converged in    12 steps ***
+
+
+  Electronic density on regular grids:       -291.9999999977        0.0000000023
+  Core density on regular grids:              291.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000021
+  Total charge density g-space grids:           0.0000000021
+
+  Overlap energy of the core charge distribution:               0.00001263861690
+  Self energy of the core charge distribution:              -1352.57951125589489
+  Core Hamiltonian energy:                                    400.98146417899113
+  Hartree energy:                                             549.73429046307240
+  Exchange-correlation energy:                               -113.95710548860619
+  Hartree-Fock Exchange energy:                               -28.31700685602884
+  Dispersion energy:                                           -0.08543533295260
+
+  Total energy:                                              -544.22329165280200
+
+  outer SCF iter =    2 RMS gradient =   0.84E-06 energy =       -544.2232916528
+  outer SCF loop converged in   2 iterations or  112 steps
+
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     Mg       1          0.464748                              1.535252
+       2     Mg       1          0.465546                              1.534454
+       3     Mg       1          0.465473                              1.534527
+       4     Mg       1          0.507610                              1.492390
+       5     Mg       1          0.464231                              1.535769
+       6     Mg       1          0.470181                              1.529819
+       7     H        2          0.935793                              0.064207
+       8     H        2          0.936203                              0.063797
+       9     H        2          0.937649                              0.062351
+      10     H        2          0.921901                              0.078099
+      11     H        2          0.920385                              0.079615
+      12     H        2          0.919884                              0.080116
+      13     H        2          0.940283                              0.059717
+      14     H        2          0.936057                              0.063943
+      15     H        2          0.935130                              0.064870
+      16     H        2          0.920315                              0.079685
+      17     H        2          0.920028                              0.079972
+      18     H        2          0.923836                              0.076164
+      19     C        3          3.834161                              0.165839
+      20     C        3          3.835378                              0.164622
+      21     C        3          3.834555                              0.165445
+      22     C        3          4.055720                             -0.055720
+      23     C        3          4.055130                             -0.055130
+      24     C        3          4.056902                             -0.056902
+      25     C        3          4.033040                             -0.033040
+      26     C        3          4.032099                             -0.032099
+      27     C        3          4.033546                             -0.033546
+      28     C        3          4.032673                             -0.032673
+      29     C        3          4.032406                             -0.032406
+      30     C        3          4.033887                             -0.033887
+      31     C        3          4.002615                             -0.002615
+      32     C        3          4.002013                             -0.002013
+      33     C        3          4.001935                             -0.001935
+      34     C        3          4.113821                             -0.113821
+      35     C        3          4.115502                             -0.115502
+      36     C        3          4.114449                             -0.114449
+      37     C        3          3.605348                              0.394652
+      38     C        3          3.605987                              0.394013
+      39     C        3          3.606061                              0.393939
+      40     C        3          4.060423                             -0.060423
+      41     C        3          4.056247                             -0.056247
+      42     C        3          4.056559                             -0.056559
+      43     C        3          3.840223                              0.159777
+      44     C        3          3.834840                              0.165160
+      45     C        3          3.832928                              0.167072
+      46     C        3          4.115791                             -0.115791
+      47     C        3          4.113259                             -0.113259
+      48     C        3          4.115043                             -0.115043
+      49     C        3          4.004785                             -0.004785
+      50     C        3          4.001919                             -0.001919
+      51     C        3          4.006009                             -0.006009
+      52     C        3          3.607067                              0.392933
+      53     C        3          3.607485                              0.392515
+      54     C        3          3.609344                              0.390656
+      55     O        4          6.567936                             -0.567936
+      56     O        4          6.567029                             -0.567029
+      57     O        4          6.565301                             -0.565301
+      58     O        4          6.659467                             -0.659467
+      59     O        4          6.663476                             -0.663476
+      60     O        4          6.661172                             -0.661172
+      61     O        4          6.806551                             -0.806551
+      62     O        4          6.808152                             -0.808152
+      63     O        4          6.809135                             -0.809135
+      64     O        4          6.565497                             -0.565497
+      65     O        4          6.566283                             -0.566283
+      66     O        4          6.559672                             -0.559672
+      67     O        4          6.646105                             -0.646105
+      68     O        4          6.652006                             -0.652006
+      69     O        4          6.656489                             -0.656489
+      70     O        4          6.799260                             -0.799260
+      71     O        4          6.810983                             -0.810983
+      72     O        4          6.788651                             -0.788651
+      73     C        3          3.531264                              0.468736
+      74     O        4          6.261164                             -0.261164
+      75     O        4          6.170009                             -0.170009
+ # Total charge                            292.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       Mg     1       2.000          1.593                         0.407
+      2       Mg     1       2.000          1.601                         0.399
+      3       Mg     1       2.000          1.599                         0.401
+      4       Mg     1       2.000          1.680                         0.320
+      5       Mg     1       2.000          1.608                         0.392
+      6       Mg     1       2.000          1.604                         0.396
+      7       H      2       1.000          0.544                         0.456
+      8       H      2       1.000          0.544                         0.456
+      9       H      2       1.000          0.544                         0.456
+     10       H      2       1.000          0.543                         0.457
+     11       H      2       1.000          0.543                         0.457
+     12       H      2       1.000          0.543                         0.457
+     13       H      2       1.000          0.545                         0.455
+     14       H      2       1.000          0.544                         0.456
+     15       H      2       1.000          0.544                         0.456
+     16       H      2       1.000          0.543                         0.457
+     17       H      2       1.000          0.543                         0.457
+     18       H      2       1.000          0.544                         0.456
+     19       C      3       4.000          3.749                         0.251
+     20       C      3       4.000          3.749                         0.251
+     21       C      3       4.000          3.750                         0.250
+     22       C      3       4.000          4.423                        -0.423
+     23       C      3       4.000          4.423                        -0.423
+     24       C      3       4.000          4.425                        -0.425
+     25       C      3       4.000          3.996                         0.004
+     26       C      3       4.000          3.995                         0.005
+     27       C      3       4.000          3.997                         0.003
+     28       C      3       4.000          3.997                         0.003
+     29       C      3       4.000          3.995                         0.005
+     30       C      3       4.000          3.997                         0.003
+     31       C      3       4.000          4.392                        -0.392
+     32       C      3       4.000          4.390                        -0.390
+     33       C      3       4.000          4.389                        -0.389
+     34       C      3       4.000          4.019                        -0.019
+     35       C      3       4.000          4.020                        -0.020
+     36       C      3       4.000          4.020                        -0.020
+     37       C      3       4.000          3.451                         0.549
+     38       C      3       4.000          3.451                         0.549
+     39       C      3       4.000          3.451                         0.549
+     40       C      3       4.000          4.430                        -0.430
+     41       C      3       4.000          4.422                        -0.422
+     42       C      3       4.000          4.425                        -0.425
+     43       C      3       4.000          3.753                         0.247
+     44       C      3       4.000          3.748                         0.252
+     45       C      3       4.000          3.746                         0.254
+     46       C      3       4.000          4.021                        -0.021
+     47       C      3       4.000          4.018                        -0.018
+     48       C      3       4.000          4.020                        -0.020
+     49       C      3       4.000          4.393                        -0.393
+     50       C      3       4.000          4.388                        -0.388
+     51       C      3       4.000          4.395                        -0.395
+     52       C      3       4.000          3.451                         0.549
+     53       C      3       4.000          3.451                         0.549
+     54       C      3       4.000          3.453                         0.547
+     55       O      4       6.000          6.461                        -0.461
+     56       O      4       6.000          6.461                        -0.461
+     57       O      4       6.000          6.464                        -0.464
+     58       O      4       6.000          6.384                        -0.384
+     59       O      4       6.000          6.384                        -0.384
+     60       O      4       6.000          6.384                        -0.384
+     61       O      4       6.000          6.444                        -0.444
+     62       O      4       6.000          6.444                        -0.444
+     63       O      4       6.000          6.444                        -0.444
+     64       O      4       6.000          6.462                        -0.462
+     65       O      4       6.000          6.464                        -0.464
+     66       O      4       6.000          6.469                        -0.469
+     67       O      4       6.000          6.384                        -0.384
+     68       O      4       6.000          6.383                        -0.383
+     69       O      4       6.000          6.384                        -0.384
+     70       O      4       6.000          6.445                        -0.445
+     71       O      4       6.000          6.440                        -0.440
+     72       O      4       6.000          6.445                        -0.445
+     73       C      3       4.000          3.309                         0.691
+     74       O      4       6.000          6.255                        -0.255
+     75       O      4       6.000          6.284                        -0.284
+
+  Total Charge                                                            0.008
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:             -544.223291652802004
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops    12 x     5 x    18              8709120       0.0%      0.0%    100.0%
+ flops     5 x    12 x    18              8709120       0.0%      0.0%    100.0%
+ flops    18 x    18 x    18             11220768       0.0%      0.0%    100.0%
+ flops    12 x    12 x    18             12192768       0.0%      0.0%    100.0%
+ flops     5 x     5 x    18             25560900       0.0%      0.0%    100.0%
+ flops    18 x    18 x     5             26127360       0.0%      0.0%    100.0%
+ flops     5 x    18 x    18             32659200       0.0%      0.0%    100.0%
+ flops    12 x     5 x    32             61931520       0.0%      0.0%    100.0%
+ flops     5 x    12 x    32             61931520       0.0%      0.0%    100.0%
+ flops    18 x    32 x    18             79792128       0.0%      0.0%    100.0%
+ flops    18 x    18 x    32             79792128       0.0%      0.0%    100.0%
+ flops    32 x    18 x    18             79792128       0.0%      0.0%    100.0%
+ flops    12 x    12 x    32             86704128       0.0%      0.0%    100.0%
+ flops    12 x    13 x    18            100009728       0.0%      0.0%    100.0%
+ flops     5 x    18 x     5            101476800       0.0%      0.0%    100.0%
+ flops    13 x    12 x    18            103783680       0.0%      0.0%    100.0%
+ flops     5 x     5 x    32            181766400       0.0%      0.0%    100.0%
+ flops    32 x    18 x     5            185379840       0.0%      0.0%    100.0%
+ flops    18 x    32 x     5            185379840       0.0%      0.0%    100.0%
+ flops    18 x    18 x    13            215115264       0.0%      0.0%    100.0%
+ flops     5 x    13 x    18            225058860       0.0%      0.0%    100.0%
+ flops    13 x     5 x    18            225058860       0.0%      0.0%    100.0%
+ flops     5 x    32 x    18            231413760       0.0%      0.0%    100.0%
+ flops     5 x    18 x    32            231413760       0.0%      0.0%    100.0%
+ flops    13 x    18 x    18            268894080       0.0%      0.0%    100.0%
+ flops    18 x    32 x    32            567410688       0.0%      0.0%    100.0%
+ flops    32 x    32 x    18            567410688       0.0%      0.0%    100.0%
+ flops    32 x    18 x    32            567410688       0.0%      0.0%    100.0%
+ flops    12 x    13 x    32            711180288       0.0%      0.0%    100.0%
+ flops     5 x    32 x     5            721612800       0.0%      0.0%    100.0%
+ flops    13 x    12 x    32            738017280       0.0%      0.0%    100.0%
+ flops     5 x    18 x    13            835492320       0.0%      0.0%    100.0%
+ flops    13 x    18 x     5            835492320       0.0%      0.0%    100.0%
+ flops    32 x    32 x     5           1318993920       0.0%      0.0%    100.0%
+ flops    32 x    18 x    13           1526294016       0.0%      0.0%    100.0%
+ flops    18 x    32 x    13           1526294016       0.0%      0.0%    100.0%
+ flops     5 x    13 x    32           1600418560       0.0%      0.0%    100.0%
+ flops    13 x     5 x    32           1600418560       0.0%      0.0%    100.0%
+ flops     5 x    32 x    32           1647083520       0.0%      0.0%    100.0%
+ flops    13 x    32 x    18           1905306624       0.0%      0.0%    100.0%
+ flops    13 x    18 x    32           1905306624       0.0%      0.0%    100.0%
+ flops    13 x    13 x    18           2115279036       0.0%      0.0%    100.0%
+ flops    32 x    32 x    32           4034920448       0.0%      0.0%    100.0%
+ flops     5 x    32 x    13           5941278720       0.0%      0.0%    100.0%
+ flops    13 x    32 x     5           5941278720       0.0%      0.0%    100.0%
+ flops    13 x    18 x    13           6878886768       0.0%      0.0%    100.0%
+ flops    32 x    32 x    13          10859716608       0.0%      0.0%    100.0%
+ flops    13 x    32 x    32          13560987648       0.0%      0.0%    100.0%
+ flops    13 x    13 x    32          15041984256       0.0%      0.0%    100.0%
+ flops    13 x    32 x    13          48916528128       0.0%      0.0%    100.0%
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                       134.694877E+09       0.0%      0.0%    100.0%
+ flops max/rank                     38.035367E+09       0.0%      0.0%    100.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                           14868960       0.0%      0.0%    100.0%
+ number of processed stacks                163296       0.0%      0.0%    100.0%
+ average stack size                                     0.0       0.0      91.1
+ marketing flops                   160.056574E+09
+ -------------------------------------------------------------------------------
+ # multiplications                           2547
+ max memory usage/rank               2.677596E+09
+ # max total images/rank                        1
+ # max 3D layers                                1
+ # MPI messages exchanged                   20376
+ MPI messages size (bytes):
+  total size                         4.548452E+09
+  min size                           0.000000E+00
+  max size                           1.391112E+06
+  average size                     223.225938E+03
+ MPI breakdown and total messages size (bytes):
+             size <=      128                  20                        0
+       128 < size <=     8192                   0                        0
+      8192 < size <=    32768                2486                 81400896
+     32768 < size <=   131072                7446                341920320
+    131072 < size <=  4194304               10424               4125143232
+   4194304 < size <= 16777216                   0                        0
+  16777216 < size                               0                        0
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast               51                     12.
+ MP_Allreduce         9385                     20.
+ MP_Alltoall         14596                 130040.
+ MP_ISend            20368                  62747.
+ MP_IRecv            20368                  57976.
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBM STATISTICS                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+    M  x    N  x    K                                          COUNT     PERCENT
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                GRID STATISTICS                              -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ LP    KERNEL             BACKEND                              COUNT     PERCENT
+ 4     collocate general  GPU                               16974402      22.68%
+ 4     integrate general  GPU                               16824752      22.48%
+ 3     collocate general  GPU                               11256976      15.04%
+ 3     integrate general  GPU                               11163040      14.91%
+ 2     collocate general  GPU                                4013130       5.36%
+ 2     integrate general  GPU                                3997168       5.34%
+ 1     collocate general  GPU                                3369632       4.50%
+ 1     integrate general  GPU                                3369632       4.50%
+ 0     collocate general  GPU                                1943312       2.60%
+ 0     integrate general  GPU                                1943312       2.60%
+ 0     collocate general  CPU                                    150       0.00%
+ 0     integrate general  CPU                                     75       0.00%
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                2554
+
+ -------------------------------------------------------------------------------
+ ----                             MULTIGRID INFO                            ----
+ -------------------------------------------------------------------------------
+ count for grid        1:         155801          cutoff [a.u.]          225.00
+ count for grid        2:         116761          cutoff [a.u.]           75.00
+ count for grid        3:         100716          cutoff [a.u.]           25.00
+ count for grid        4:         145531          cutoff [a.u.]            8.33
+ total gridlevel count  :         518809
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group                4
+ MP_Bcast             8188                 411844.
+ MP_Allreduce        20233                    524.
+ MP_Sync               779
+ MP_Alltoall          3702               63486802.
+ MP_SendRecv          2706                3766331.
+ MP_ISendRecv         3369                3141209.
+ MP_Wait              3369
+ MP_comm_split         112
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2024.1, the CP2K developers group (2024).
+ CP2K is freely available from https://www.cp2k.org/ .
+
+ Kuehne,Thomas D.; Iannuzzi,Marcella; Del Ben,Mauro;
+ Rybkin,Vladimir V.; Seewald,Patrick; Stein,Frederick; Laino,Teodoro;
+ Khaliullin,Rustam Z.; Schuett,Ole; Schiffmann,Florian; Golze,Dorothea;
+ Wilhelm,Jan; Chulkov,Sergey; Bani-Hashemian,Mohammad Hossein;
+ Weber,Valery; Borstnik,Urban; Taillefumier,Mathieu;
+ Jakobovits,Alice Shoshana; Lazzaro,Alfio; Pabst,Hans; Mueller,Tiziano;
+ Schade,Robert; Guidon,Manuel; Andermatt,Samuel; Holmberg,Nico;
+ Schenter,Gregory K.; Hehn,Anna; Bussy,Augustin; Belleflamme,Fabian;
+ Tabacchi,Gloria; Gloess,Andreas; Lass,Michael; Bethune,Iain;
+ Mundy,Christopher J.; Plessl,Christian; Watkins,Matt;
+ VandeVondele,Joost; Krack,Matthias; Hutter,Juerg. 
+ The Journal of Chemical Physics, 152 (19), (2020). 
+ CP2K: An electronic structure and molecular dynamics software package -
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ Goerigk, Lars; Hansen, Andreas; Bauer, Christoph; Ehrlich, Stephan;
+ Najibi, Asim; Grimme, Stefan. , 19 (48), (2017). 
+ A look at the density functional theory zoo with the advanced GMTKN55 database
+ for general main group thermochemistry, kinetics and noncovalent interactions.
+ https://doi.org/10.1039/C7CP04913G
+
+ Schuett, Ole; Messmer, Peter; Hutter, Juerg; VandeVondele, Joost. 
+ Electronic Structure Calculations on Graphics Processing Units, John
+ Wiley & Sons, Ltd, 173-190 (2016). 
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for
+ Linear Scaling Density Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ Heinecke, A; Henry, G; Hutchinson, M; Pabst, H. 
+ Proceedings of Intl. Supercomputing Conference, 981-991 (2016). 
+ LIBXSMM: Accelerating Small Matrix Multiplications
+ by Runtime Code Generation.
+ https://doi.org/10.1109/SC.2016.83
+
+ Borstnik, U; VandeVondele, J; Weber, V; Hutter, J. 
+ PARALLEL COMPUTING, 40 (5-6), 47-58 (2014). 
+ Sparse matrix multiplication: The distributed block-compressed sparse
+ row library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ Hutter, J; Iannuzzi, M; Schiffmann, F; VandeVondele, J. 
+ WIREs Comput Mol Sci., 4 (1), 15-25 (2014). 
+ CP2K: atomistic simulations of condensed matter systems.
+ https://doi.org/10.1002/wcms.1159
+
+ Marek, A; Blum, V; Johanni, R; Havu, V; Lang, B; Auckenthaler, T;
+ Heinecke, A; Bungartz, H; Lederer, H. 
+ Journal of Physics: Condensed Matter, 26 (21), (2014). 
+ The ELPA library: scalable parallel eigenvalue solutions for
+ electronic structure
+ theory and computational science.
+ https://doi.org/10.1088/0953-8984/26/21/213201
+
+ Grimme, S; Ehrlich, S; Goerigk, L. 
+ JOURNAL OF COMPUTATIONAL CHEMISTRY, 32, 1456 (2011). 
+ Effect of the damping function in dispersion corrected density functional theory.
+ https://doi.org/10.1002/jcc.21759
+
+ Guidon, M; Hutter, J; VandeVondele, J. 
+ JOURNAL OF CHEMICAL THEORY AND COMPUTATION, 6 (8), 2348-2364 (2010). 
+ Auxiliary Density Matrix Methods for Hartree-Fock Exchange Calculations.
+ https://doi.org/10.1021/ct1002225
+
+ Grimme, S; Antony, J; Ehrlich, S; Krieg, H. 
+ JOURNAL OF CHEMICAL PHYSICS, 132 (15), 154104 (2010). 
+ A consistent and accurate ab initio parametrization of density
+ functional dispersion correction (DFT-D) for the 94 elements H-Pu.
+ https://doi.org/10.1063/1.3382344
+
+ Guidon, M; Hutter, J; VandeVondele, J. 
+ JOURNAL OF CHEMICAL THEORY AND COMPUTATION, 5 (11), 3010-3021 (2009). 
+ Robust Periodic Hartree-Fock Exchange for Large-Scale Simulations Using
+ Gaussian Basis Sets.
+ https://doi.org/10.1021/ct900494g
+
+ Guidon, M; Schiffmann, F; Hutter, J; VandeVondele, J. 
+ JOURNAL OF CHEMICAL PHYSICS, 128 (21), 214104 (2008). 
+ Ab initio molecular dynamics using hybrid density functionals.
+ https://doi.org/10.1063/1.2931945
+
+ VandeVondele, J; Hutter, J. 
+ JOURNAL OF CHEMICAL PHYSICS, 127 (11), 114105 (2007). 
+ Gaussian basis sets for accurate calculations on molecular systems in
+ gas and condensed phases.
+ https://doi.org/10.1063/1.2770708
+
+ Krack, M. 
+ THEORETICAL CHEMISTRY ACCOUNTS, 114 (1-3), 145-152 (2005). 
+ Pseudopotentials for H to Kr optimized for gradient-corrected
+ exchange-correlation functionals.
+ https://doi.org/10.1007/s00214-005-0655-y
+
+ VandeVondele, J; Krack, M; Mohamed, F; Parrinello, M; Chassaing, T;
+ Hutter, J. COMPUTER PHYSICS COMMUNICATIONS, 167 (2), 103-128 (2005). 
+ QUICKSTEP: Fast and accurate density functional calculations using a
+ mixed Gaussian and plane waves approach.
+ https://doi.org/10.1016/j.cpc.2004.12.014
+
+ Frigo, M; Johnson, SG. 
+ PROCEEDINGS OF THE IEEE, 93 (2), 216-231 (2005). 
+ The design and implementation of FFTW3.
+ https://doi.org/10.1109/JPROC.2004.840301
+
+ Heyd, J; Scuseria, GE. 
+ JOURNAL OF CHEMICAL PHYSICS, 120 (16), 7274-7280 (2004). 
+ Assessment and validation of a screened Coulomb hybrid density
+ functional.
+ https://doi.org/10.1063/1.1668634
+
+ VandeVondele, J; Hutter, J. 
+ JOURNAL OF CHEMICAL PHYSICS, 118 (10), 4365-4369 (2003). 
+ An efficient orbital transformation method for electronic structure
+ calculations.
+ https://doi.org/10.1063/1.1543154
+
+ Hartwigsen, C; Goedecker, S; Hutter, J. 
+ PHYSICAL REVIEW B, 58 (7), 3641-3662 (1998). 
+ Relativistic separable dual-space Gaussian pseudopotentials from H to Rn.
+ https://doi.org/10.1103/PhysRevB.58.3641
+
+ Lippert, G; Hutter, J; Parrinello, M. 
+ MOLECULAR PHYSICS, 92 (3), 477-487 (1997). 
+ A hybrid Gaussian and plane wave density functional scheme.
+ https://doi.org/10.1080/002689797170220
+
+ Perdew, JP; Burke, K; Ernzerhof, M. 
+ PHYSICAL REVIEW LETTERS, 77 (18), 3865-3868 (1996). 
+ Generalized gradient approximation made simple.
+ https://doi.org/10.1103/PhysRevLett.77.3865
+
+ Goedecker, S; Teter, M; Hutter, J. 
+ PHYSICAL REVIEW B, 54 (3), 1703-1710 (1996). 
+ Separable dual-space Gaussian pseudopotentials.
+ https://doi.org/10.1103/PhysRevB.54.1703
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.177    0.179 1163.734 1163.735
+ qs_energies                          1  2.0    0.000    0.000 1162.220 1162.220
+ scf_env_do_scf                       1  3.0    0.001    0.001 1158.208 1158.209
+ qs_ks_update_qs_env                114  5.0    0.001    0.001 1091.131 1091.133
+ rebuild_ks_matrix                  112  6.0    0.000    0.000 1091.096 1091.096
+ qs_ks_build_kohn_sham_matrix       112  7.0    0.015    0.016 1091.095 1091.095
+ scf_env_do_scf_inner_loop          112  4.0    0.005    0.011  995.408  995.415
+ hfx_ks_matrix                      112  8.0    0.002    0.003  715.623  715.624
+ integrate_four_center              112  9.0    1.340    1.347  715.570  715.571
+ integrate_four_center_main         112 10.0    1.454    1.888  694.378  707.973
+ integrate_four_center_bin         7264 11.0  692.924  706.458  692.924  706.458
+ qs_vxc_create                      224  8.0    0.002    0.002  233.734  233.734
+ xc_vxc_pw_create                   224  9.0    1.559    1.702  233.731  233.731
+ xc_rho_set_and_dset_create         224 10.0    1.468    1.552  192.017  196.529
+ xc_functional_eval                 336 11.0    0.004    0.005  161.108  165.393
+ init_scf_loop                        2  4.0    0.000    0.000  162.795  162.796
+ xwpbe_lda_eval                     224 12.0  137.802  141.627  137.802  141.627
+ sum_up_and_integrate               112  8.0    0.003    0.004  101.961  102.232
+ integrate_v_rspace                 224  9.0    0.044    0.050  101.479  101.745
+ grid_integrate_task_list           224 10.0   85.335   86.917   85.335   86.917
+ pw_transfer                       3926 10.7    0.381    0.462   80.663   85.476
+ fft_wrap_pw1pw2                   3702 11.8    0.046    0.057   79.351   84.180
+ fft_wrap_pw1pw2_230               2355 13.1    0.023    0.026   74.759   79.646
+ calculate_rho_elec                 225  7.5    1.109    1.133   61.757   62.552
+ xc_pw_derive                      1344 11.0    0.020    0.021   57.403   61.890
+ qs_rho_update_rho_low              113  5.0    0.000    0.000   45.552   45.941
+ pw_gpu_r3dc1d_3d_ps               1797 13.6   12.903   13.505   40.337   45.459
+ xc_pw_divergence                   224 10.0    0.009    0.010   39.281   43.668
+ pw_gpu_c1dr3d_3d_ps               1905 14.0   15.253   15.708   38.937   39.448
+ grid_collocate_task_list           225  8.5   34.924   36.029   34.924   36.029
+ mp_sync                            779 11.4   14.188   27.429   14.188   27.429
+ density_rs2pw                      225  8.5    0.011    0.012   25.580   27.147
+ pbe_lda_eval                       112 12.0   23.302   23.837   23.302   23.837
+ admm_mo_calc_rho_aux               112  8.0    0.001    0.002   23.286   23.353
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 2
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-06-07 19:26:05.153
+ ***** ** ***  *** **   PROGRAM RAN ON                                      r7n1
+ **    ****   ******    PROGRAM RAN BY                                   uh03203
+ ***** **    ** ** **   PROGRAM PROCESS ID                               1649442
+  **** **  *******  **  PROGRAM STOPPED IN /gs/fs/tga-harada/Moin/HTP_MOF/mof_df
+                                           t/Review_one/new_calc/R1-6_excited_st
+                                           ate_photomech/runs/9f8e842/optD_cdft

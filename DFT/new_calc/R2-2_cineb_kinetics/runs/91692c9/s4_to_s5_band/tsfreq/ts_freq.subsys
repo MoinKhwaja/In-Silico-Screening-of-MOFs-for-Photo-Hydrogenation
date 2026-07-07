@@ -1,0 +1,15 @@
+ &SUBSYS
+     &CELL
+        CELL_FILE_FORMAT CIF
+        CELL_FILE_NAME cell.cif
+     &END CELL
+
+     &TOPOLOGY
+       COORD_FILE_FORMAT XYZ
+       COORD_FILE_NAME ts_final.xyz
+       &CENTER_COORDINATES F
+       &END CENTER_COORDINATES
+     &END TOPOLOGY
+
+  @INCLUDE 'kinds_only.inc'
+  &END SUBSYS

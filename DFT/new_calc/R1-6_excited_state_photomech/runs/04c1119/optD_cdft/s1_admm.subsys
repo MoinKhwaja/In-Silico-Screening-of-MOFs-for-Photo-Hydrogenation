@@ -1,0 +1,48 @@
+ &SUBSYS
+     &CELL
+        CELL_FILE_FORMAT CIF
+        CELL_FILE_NAME s0.cif
+     &END CELL
+
+     &TOPOLOGY
+       COORD_FILE_FORMAT XYZ
+       COORD_FILE_NAME s1_final.xyz
+       CONN_FILE_FORMAT OFF
+     &END TOPOLOGY
+
+    &KIND Zn
+      ELEMENT      Zn
+      BASIS_SET    DZVP-MOLOPT-SR-GTH
+      BASIS_SET AUX_FIT cFIT12
+      POTENTIAL    GTH-PBE-q12
+    &END KIND
+
+    &KIND H
+      ELEMENT      H
+      BASIS_SET    DZVP-MOLOPT-GTH
+      BASIS_SET AUX_FIT cpFIT3
+      POTENTIAL    GTH-PBE-q1
+    &END KIND
+
+    &KIND C
+      ELEMENT      C
+      BASIS_SET    DZVP-MOLOPT-GTH
+      BASIS_SET AUX_FIT cpFIT3
+      POTENTIAL    GTH-PBE-q4
+    &END KIND
+
+    &KIND N
+      ELEMENT      N
+      BASIS_SET    DZVP-MOLOPT-SR-GTH
+      BASIS_SET AUX_FIT cpFIT3
+      POTENTIAL    GTH-PBE-q5
+    &END KIND
+
+    &KIND O
+      ELEMENT      O
+      BASIS_SET    DZVP-MOLOPT-GTH
+      BASIS_SET AUX_FIT cpFIT3
+      POTENTIAL    GTH-PBE-q6
+    &END KIND
+
+  &END SUBSYS

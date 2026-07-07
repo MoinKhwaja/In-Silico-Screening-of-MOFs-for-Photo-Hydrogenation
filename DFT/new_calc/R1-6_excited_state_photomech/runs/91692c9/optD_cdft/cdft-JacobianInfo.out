@@ -1,0 +1,213 @@
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          1
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.043572471833
+  Deviation from target       :                                  3.936E-01
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   31.9     0.00000130     -1706.4603405270 -1.71E+03
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.043553179244
+  Deviation from target       :                                  3.936E-01
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     2 OT DIIS     0.80E-01   33.4     0.00000114     -1706.4603407118 -1.85E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.043524630801
+  Deviation from target       :                                  3.935E-01
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     3 OT DIIS     0.80E-01   30.7     0.00000105     -1706.4603409875 -2.76E-07
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.043505934860
+  Deviation from target       :                                  3.935E-01
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     4 OT DIIS     0.80E-01   30.8     0.00000091     -1706.4603411824 -1.95E-07
+
+  *** SCF run converged in     4 steps ***
+
+
+  Electronic density on regular grids:       -755.9999995009        0.0000004991
+  Core density on regular grids:              755.9999999996       -0.0000000004
+  Total charge density on r-space grids:        0.0000004986
+  Total charge density g-space grids:           0.0000004986
+
+  Overlap energy of the core charge distribution:               0.00014156586212
+  Self energy of the core charge distribution:              -4353.77003449971471
+  Core Hamiltonian energy:                                   1262.72042162659682
+  Hartree energy:                                            1783.98717732554292
+  Exchange-correlation energy:                               -318.96957011051035
+  Hartree-Fock Exchange energy:                               -80.29188798356680
+  Dispersion energy:                                           -0.13855663633366
+
+  Total energy:                                             -1706.46034118244984
+
+  outer SCF iter =    1 RMS gradient =   0.91E-06 energy =      -1706.4603411824
+  outer SCF loop converged in   1 iterations or    4 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.043505934860
+  Deviation from target       :                                  3.935E-01
+  Strength of constraint      :                             0.005000000000
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================
+
+ ================================== JACOBIAN CALCULATION =================================
+ Evaluating inverse Jacobian using finite differences
+ Energy evaluation:          0, CDFT SCF iteration:          2
+ Type               : First order forward difference
+ Step size          :   5.0000E-03
+ 
+ #####################################
+ ###  Constraint          1 of   1 ###
+ #####################################
+ #####################################
+ ###  Energy evaluation   1 of   1 ###
+ #####################################
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.005606278142
+  Deviation from target       :                                  3.556E-01
+  Strength of constraint      :                            29.604988715936
+  ------------------------------------------------------------------------
+
+ *** WARNING in hfx_types.F:2094 :: Periodic Hartree Fock calculation   ***
+ *** requested with the use of a truncated or shortrange potential. The ***
+ *** cutoff radius is larger than half the minimal cell dimension. This ***
+ *** may lead to unphysical total energies. Reduce the cutoff radius in ***
+ *** order to avoid possible problems.                                  ***
+
+     1 OT DIIS     0.80E-01   33.3     0.00000093     -1695.7550112218 -1.70E+03
+
+  *** SCF run converged in     1 steps ***
+
+
+  Electronic density on regular grids:       -755.9999995009        0.0000004991
+  Core density on regular grids:              755.9999999996       -0.0000000004
+  Total charge density on r-space grids:        0.0000004987
+  Total charge density g-space grids:           0.0000004987
+
+  Overlap energy of the core charge distribution:               0.00014156586212
+  Self energy of the core charge distribution:              -4353.77003449971471
+  Core Hamiltonian energy:                                   1264.22321336126038
+  Hartree energy:                                            1782.89417718694608
+  Exchange-correlation energy:                               -319.14898913174591
+  Hartree-Fock Exchange energy:                               -80.34268291983174
+  Dispersion energy:                                           -0.13855663633366
+
+  Total energy:                                             -1695.75501122184824
+
+  outer SCF iter =    1 RMS gradient =   0.93E-06 energy =      -1695.7550112218
+  outer SCF loop converged in   1 iterations or    1 steps
+
+
+  --------------------- Becke constraint information ---------------------
+  Atomic group                :                                          1
+  Type of constraint          :                  Charge density constraint
+  Target value of constraint  :                            -0.350000000000
+  Current value of constraint :                             0.005606278142
+  Deviation from target       :                                  3.556E-01
+  Strength of constraint      :                            29.604988715936
+  ------------------------------------------------------------------------
+
+ ================================== JACOBIAN CALCULATED ==================================

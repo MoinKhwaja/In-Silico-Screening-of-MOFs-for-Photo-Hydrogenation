@@ -1,0 +1,7 @@
+mat	band	rep	ea_ev	n_total	n_active	dir
+0e64acd	s4_to_s5_band	7	3.892	208	33	/gs/fs/tga-harada/Moin/HTP_MOF/mof_dft/Review_one/new_calc/R2-2_cineb_kinetics/runs/0e64acd/s4_to_s5_band/tsfreq
+07c07d3	s4_to_s5_band2	7	3.839	200	40	/gs/fs/tga-harada/Moin/HTP_MOF/mof_dft/Review_one/new_calc/R2-2_cineb_kinetics/runs/07c07d3/s4_to_s5_band2/tsfreq
+74ace65	s4_to_s5_band	6	4.735	106	31	/gs/fs/tga-harada/Moin/HTP_MOF/mof_dft/Review_one/new_calc/R2-2_cineb_kinetics/runs/74ace65/s4_to_s5_band/tsfreq
+91692c9	s4_to_s5_band	7	4.750	164	37	/gs/fs/tga-harada/Moin/HTP_MOF/mof_dft/Review_one/new_calc/R2-2_cineb_kinetics/runs/91692c9/s4_to_s5_band/tsfreq
+52ef7e9	s3_to_s4_min	8	2.966	95	14	/gs/fs/tga-harada/Moin/HTP_MOF/mof_dft/Review_one/new_calc/R2-2_cineb_kinetics/runs/52ef7e9/s3_to_s4_min/tsfreq
+52ef7e9	s4_to_s5_bandA	11	3.346	94	69	/gs/fs/tga-harada/Moin/HTP_MOF/mof_dft/Review_one/new_calc/R2-2_cineb_kinetics/runs/52ef7e9/s4_to_s5_bandA/tsfreq

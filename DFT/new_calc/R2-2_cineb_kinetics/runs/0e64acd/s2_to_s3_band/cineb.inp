@@ -1,0 +1,159 @@
+&GLOBAL
+  PROJECT_NAME cineb
+  PRINT_LEVEL MEDIUM
+  RUN_TYPE BAND
+&END GLOBAL
+
+&FORCE_EVAL
+  METHOD Quickstep
+  &DFT
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_MOLOPT_UCL
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_MOLOPT
+    POTENTIAL_FILE_NAME /home/3/uh03203/Documents/cp2k/data/GTH_POTENTIALS
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_ADMM_MOLOPT
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_ADMM
+    BASIS_SET_FILE_NAME /home/3/uh03203/Documents/cp2k/data/BASIS_SET
+    MULTIPLICITY 1            ! closed-shell Al framework
+
+    &MGRID
+      CUTOFF 450
+      REL_CUTOFF 60
+      NGRIDS 4
+    &END MGRID
+
+    &QS
+      METHOD GPW
+      EPS_DEFAULT 1.0E-12
+    &END QS
+
+    &SCF
+      SCF_GUESS ATOMIC        ! per-replica geometries differ from the bare s_n .wfn
+                              ! (gas molecule added) -> the s_n wfn is dimensionally
+                              ! incompatible; start atomic, RESTART only on band restart.
+      EPS_SCF 1.0E-5
+      MAX_SCF 100
+      MAX_ITER_LUMO 1000
+      IGNORE_CONVERGENCE_FAILURE
+      &OT
+        MINIMIZER DIIS
+        PRECONDITIONER FULL_SINGLE_INVERSE
+      &END OT
+      &OUTER_SCF
+        OPTIMIZER DIIS
+        EPS_SCF 1.0E-4
+        MAX_SCF 100
+      &END OUTER_SCF
+    &END SCF
+
+    &XC
+      &XC_FUNCTIONAL PBE
+      &END XC_FUNCTIONAL
+      &vdW_POTENTIAL
+        DISPERSION_FUNCTIONAL PAIR_POTENTIAL
+        &PAIR_POTENTIAL
+          TYPE DFTD3
+          REFERENCE_FUNCTIONAL PBE
+          PARAMETER_FILE_NAME /home/3/uh03203/Documents/cp2k/data/dftd3.dat
+          R_CUTOFF 10
+        &END PAIR_POTENTIAL
+      &END vdW_POTENTIAL
+    &END XC
+  &END DFT
+
+  &SUBSYS
+    &CELL
+      CELL_FILE_FORMAT CIF
+      CELL_FILE_NAME cell.cif
+    &END CELL
+    &TOPOLOGY
+      COORD_FILE_FORMAT XYZ
+      COORD_FILE_NAME ../../../inputs/0e64acd/s2_to_s3_A.xyz
+      &CENTER_COORDINATES F
+      &END CENTER_COORDINATES
+    &END TOPOLOGY
+    ! Master &KIND list copied from s1.subsys; covers every element in the
+    ! augmented endpoints (Al C H N O) plus all other project metals.
+    @INCLUDE 'kinds_only.inc'
+  &END SUBSYS
+&END FORCE_EVAL
+
+&MOTION
+  &BAND
+    NPROC_REP 3
+    BAND_TYPE CI-NEB
+    NUMBER_OF_REPLICA 15           ! more images for the long cleavage+lift path
+    K_SPRING 0.05
+    ROTATE_FRAMES F
+    ALIGN_FRAMES F               ! 3D-periodic framework: do NOT re-register images
+                                 ! against the lattice; endpoints are already aligned.
+    &CI_NEB
+      NSTEPS_IT 10               ! relax the plain NEB band more before turning on the climbing image
+    &END CI_NEB
+    &OPTIMIZE_BAND
+      ! MD quick-min: projected velocity Verlet zeroes any uphill velocity, so the
+      ! band slides downhill to the MEP without the oscillation the DIIS/SD steps showed.
+      OPT_TYPE MD
+      &MD
+        MAX_STEPS 500
+        TIMESTEP 1.0
+        TEMPERATURE 0.0
+        &VEL_CONTROL
+          PROJ_VELOCITY_VERLET T
+          ANNEALING 0.98
+          SD_LIKE F
+        &END VEL_CONTROL
+      &END MD
+    &END OPTIMIZE_BAND
+    &CONVERGENCE_CONTROL
+      MAX_FORCE 0.0010           ! Hartree/Bohr
+      RMS_FORCE 0.0007
+    &END CONVERGENCE_CONTROL
+
+    &REPLICA
+      COORD_FILE_NAME ../../../inputs/0e64acd/s2_to_s3_A.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_01.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_02.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_03.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_04.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_05.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_06.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_07.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_08.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_09.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_10.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_11.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_12.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME image_13.xyz
+    &END REPLICA
+    &REPLICA
+      COORD_FILE_NAME ../../../inputs/0e64acd/s2_to_s3_B.xyz
+    &END REPLICA
+
+  &END BAND
+&END MOTION

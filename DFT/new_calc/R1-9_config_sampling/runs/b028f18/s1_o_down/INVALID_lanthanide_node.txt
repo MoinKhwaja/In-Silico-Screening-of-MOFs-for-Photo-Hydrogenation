@@ -1,0 +1,1 @@
+EXCLUDED: b028f18 has an Nd(4f)+Cu(3d) open-shell node; original s1 never converged at MULT 1; these R1-9 configs are built on an unconverged, wrong-spin reference and are INVALID. Needs UKS high-spin treatment. See capture-screen caveats.

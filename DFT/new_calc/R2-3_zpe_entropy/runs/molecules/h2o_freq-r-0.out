@@ -1,0 +1,2584 @@
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-05-19 13:25:11.685
+ ***** ** ***  *** **   PROGRAM STARTED ON                                 r17n2
+ **    ****   ******    PROGRAM STARTED BY                               uh03203
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2414505
+  **** **  *******  **  PROGRAM STARTED IN /gs/fs/tga-harada/Moin/HTP_MOF/mof_df
+                                           t/Review_one/new_calc/R2-3_zpe_entrop
+                                           y/runs/molecules
+
+ CP2K| version string:                                       CP2K version 2024.1
+ CP2K| source code revision number:                                  git:b4a17a5
+ CP2K| cp2kflags: omp libint fftw3 libxc libgrpp elpa elpa_nvidia_gpu parallel m
+ CP2K|            pi_f08 scalapack cosma xsmm dbcsr_acc plumed2 spglib mkl siriu
+ CP2K|            us libvori libbqb offload_cuda spla_gemm_offloading libvdwxc h
+ CP2K|            hdf5
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                       Fri Mar 22 01:50:50 PM JST 2024
+ CP2K| Program compiled on                                                 r1n10
+ CP2K| Program compiled for                                           local_cuda
+ CP2K| Data directory path      /gs/fs/hpe/fukuoka/builds/cp2k/v2024.1/cp2k/data
+ CP2K| Input file name                                          h2o_freq-r-0.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name            /home/3/uh03203/Documents/cp2k/data/BASI
+ GLOBAL| Potential file name            /home/3/uh03203/Documents/cp2k/data/GTH_
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      h2o_final.xyz
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                               h2o_freq-r-0
+ GLOBAL| Run type                                           VIBRATIONAL_ANALYSIS
+ GLOBAL| FFT library                                                       FFTW3
+ GLOBAL| Diagonalization library                                            ELPA
+ GLOBAL| DGEMM library                                                      SPLA
+ GLOBAL| Minimum number of eigenvectors for ELPA usage                        16
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                     COSMA
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| FFTs using library dependent lengths                                  F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                               MEDIUM
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             4
+ GLOBAL| Number of threads for this process                                    2
+ GLOBAL| This output is from process                                           0
+ GLOBAL| Stack size for threads created by OpenMP (OMP_STACKSIZE)        default
+ GLOBAL| CPU model name                          AMD EPYC 9654 96-Core Processor
+ GLOBAL| CPUID                                                              1003
+ GLOBAL| Compiled for CPUID                                                 1000
+
+ *** HINT in environment.F:920 :: The compiler target flags (x86_sse4)     ***
+ *** used to build this binary cannot exploit all extensions of this CPU   ***
+ *** model (x86_avx512). Consider compiler target flags as part of FCFLAGS ***
+ *** and CFLAGS (ARCH file).                                               ***
+
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            791704676     791704676     791704676     791704676
+ MEMORY| MemFree             584737732     584737732     584737732     584737732
+ MEMORY| Buffers                     0             0             0             0
+ MEMORY| Cached              129654064     129654064     129654064     129654064
+ MEMORY| Slab                 10794944      10794944      10794944      10794944
+ MEMORY| SReclaimable          1293528       1293528       1293528       1293528
+ MEMORY| MemLikelyFree       715685324     715685324     715685324     715685324
+
+
+ *** Fundamental physical constants (SI units) ***
+
+ *** Literature: B. J. Mohr and B. N. Taylor,
+ ***             CODATA recommended values of the fundamental physical
+ ***             constants: 2006, Web Version 5.1
+ ***             http://physics.nist.gov/constants
+
+ Speed of light in vacuum [m/s]                             2.99792458000000E+08
+ Magnetic constant or permeability of vacuum [N/A**2]       1.25663706143592E-06
+ Electric constant or permittivity of vacuum [F/m]          8.85418781762039E-12
+ Planck constant (h) [J*s]                                  6.62606896000000E-34
+ Planck constant (h-bar) [J*s]                              1.05457162825177E-34
+ Elementary charge [C]                                      1.60217648700000E-19
+ Electron mass [kg]                                         9.10938215000000E-31
+ Electron g factor [ ]                                     -2.00231930436220E+00
+ Proton mass [kg]                                           1.67262163700000E-27
+ Fine-structure constant                                    7.29735253760000E-03
+ Rydberg constant [1/m]                                     1.09737315685270E+07
+ Avogadro constant [1/mol]                                  6.02214179000000E+23
+ Boltzmann constant [J/K]                                   1.38065040000000E-23
+ Atomic mass unit [kg]                                      1.66053878200000E-27
+ Bohr radius [m]                                            5.29177208590000E-11
+
+ *** Conversion factors ***
+
+ [u] -> [a.u.]                                              1.82288848426455E+03
+ [Angstrom] -> [Bohr] = [a.u.]                              1.88972613288564E+00
+ [a.u.] = [Bohr] -> [Angstrom]                              5.29177208590000E-01
+ [a.u.] -> [s]                                              2.41888432650478E-17
+ [a.u.] -> [fs]                                             2.41888432650478E-02
+ [a.u.] -> [J]                                              4.35974393937059E-18
+ [a.u.] -> [N]                                              8.23872205491840E-08
+ [a.u.] -> [K]                                              3.15774647902944E+05
+ [a.u.] -> [kJ/mol]                                         2.62549961709828E+03
+ [a.u.] -> [kcal/mol]                                       6.27509468713739E+02
+ [a.u.] -> [Pa]                                             2.94210107994716E+13
+ [a.u.] -> [bar]                                            2.94210107994716E+08
+ [a.u.] -> [atm]                                            2.90362800883016E+08
+ [a.u.] -> [eV]                                             2.72113838565563E+01
+ [a.u.] -> [Hz]                                             6.57968392072181E+15
+ [a.u.] -> [1/cm] (wave numbers)                            2.19474631370540E+05
+ [a.u./Bohr**2] -> [1/cm]                                   5.14048714338585E+03
+ 
+
+ CELL_TOP| Volume [angstrom^3]:                                      3375.000000
+ CELL_TOP| Vector a [angstrom    15.000     0.000     0.000   |a| =    15.000000
+ CELL_TOP| Vector b [angstrom     0.000    15.000     0.000   |b| =    15.000000
+ CELL_TOP| Vector c [angstrom     0.000     0.000    15.000   |c| =    15.000000
+ CELL_TOP| Angle (b,c), alpha [degree]:                                90.000000
+ CELL_TOP| Angle (a,c), beta  [degree]:                                90.000000
+ CELL_TOP| Angle (a,b), gamma [degree]:                                90.000000
+ CELL_TOP| Numerically orthorhombic:                                         YES
+ CELL_TOP| Periodicity                                                      NONE
+
+ CELL| Volume [angstrom^3]:                                          3375.000000
+ CELL| Vector a [angstrom]:      15.000     0.000     0.000   |a| =    15.000000
+ CELL| Vector b [angstrom]:       0.000    15.000     0.000   |b| =    15.000000
+ CELL| Vector c [angstrom]:       0.000     0.000    15.000   |c| =    15.000000
+ CELL| Angle (b,c), alpha [degree]:                                    90.000000
+ CELL| Angle (a,c), beta  [degree]:                                    90.000000
+ CELL| Angle (a,b), gamma [degree]:                                    90.000000
+ CELL| Numerically orthorhombic:                                             YES
+ CELL| Periodicity                                                          NONE
+
+ CELL_REF| Volume [angstrom^3]:                                      3375.000000
+ CELL_REF| Vector a [angstrom    15.000     0.000     0.000   |a| =    15.000000
+ CELL_REF| Vector b [angstrom     0.000    15.000     0.000   |b| =    15.000000
+ CELL_REF| Vector c [angstrom     0.000     0.000    15.000   |c| =    15.000000
+ CELL_REF| Angle (b,c), alpha [degree]:                                90.000000
+ CELL_REF| Angle (a,c), beta  [degree]:                                90.000000
+ CELL_REF| Angle (a,b), gamma [degree]:                                90.000000
+ CELL_REF| Numerically orthorhombic:                                         YES
+ CELL_REF| Periodicity                                                      NONE
+
+ *******************************************************************************
+ *******************************************************************************
+ **                                                                           **
+ **     #####                         ##              ##                      **
+ **    ##   ##            ##          ##              ##                      **
+ **   ##     ##                       ##            ######                    **
+ **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
+ **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
+ **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
+ **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
+ **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
+ **           ##                                                    ##        **
+ **                                                                           **
+ **                                                ... make the atoms dance   **
+ **                                                                           **
+ **            Copyright (C) by CP2K developers group (2000-2024)             **
+ **                      J. Chem. Phys. 152, 194103 (2020)                    **
+ **                                                                           **
+ *******************************************************************************
+
+ DFT| Spin restricted Kohn-Sham (RKS) calculation                            RKS
+ DFT| Multiplicity                                                             1
+ DFT| Number of spin states                                                    1
+ DFT| Charge                                                                   0
+ DFT| Self-interaction correction (SIC)                                       NO
+ DFT| Cutoffs: density                                              1.000000E-10
+ DFT|          gradient                                             1.000000E-10
+ DFT|          tau                                                  1.000000E-10
+ DFT|          cutoff_smoothing_range                               0.000000E+00
+ DFT| XC density smoothing                                                  NONE
+ DFT| XC derivatives                                                          PW
+
+ FUNCTIONAL| PBE:
+ FUNCTIONAL| J.P.Perdew, K.Burke, M.Ernzerhof, Phys. Rev. Letter, vol. 77, n 18,
+ FUNCTIONAL|  pp. 3865-3868, (1996) {spin unpolarized}                          
+
+ vdW POTENTIAL|                                                   Pair Potential
+ vdW POTENTIAL|          DFT-D3 (Version 3.1)
+ vdW POTENTIAL|          Potential Form: S. Grimme et al, JCP 132: 154104 (2010)
+ vdW POTENTIAL|          Zero Damping
+ vdW POTENTIAL|          Cutoff Radius [Bohr]:                             18.90
+ vdW POTENTIAL|          s6 Scaling Factor:                               1.0000
+ vdW POTENTIAL|          sr6 Scaling Factor:                              1.2170
+ vdW POTENTIAL|          s8 Scaling Factor:                               0.7220
+ vdW POTENTIAL|          Cutoff for CN calculation:                   0.1000E-05
+
+ QS| Method:                                                                 GPW
+ QS| Density plane wave grid type                        NON-SPHERICAL FULLSPACE
+ QS| Number of grid levels:                                                    4
+ QS| Density cutoff [a.u.]:                                                225.0
+ QS| Multi grid cutoff [a.u.]: 1) grid level                               225.0
+ QS|                           2) grid level                                75.0
+ QS|                           3) grid level                                25.0
+ QS|                           4) grid level                                 8.3
+ QS| Grid level progression factor:                                          3.0
+ QS| Relative density cutoff [a.u.]:                                        30.0
+ QS| Interaction thresholds: eps_pgf_orb:                                1.0E-05
+ QS|                         eps_filter_matrix:                          0.0E+00
+ QS|                         eps_core_charge:                            1.0E-12
+ QS|                         eps_rho_gspace:                             1.0E-10
+ QS|                         eps_rho_rspace:                             1.0E-10
+ QS|                         eps_gvg_rspace:                             1.0E-05
+ QS|                         eps_ppl:                                    1.0E-02
+ QS|                         eps_ppnl:                                   1.0E-07
+
+
+ ATOMIC KIND INFORMATION
+
+  1. Atomic kind: O                                     Number of atoms:       1
+
+     Orbital Basis Set                                           DZVP-MOLOPT-GTH
+
+       Number of orbital shell sets:                                           1
+       Number of orbital shells:                                               5
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                   14
+       Number of spherical basis functions:                                   13
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    2s               12.015955      -0.284499
+                                                         5.108150      -0.322498
+                                                         2.048398       0.148191
+                                                         0.832382       0.295475
+                                                         0.352316       0.150829
+                                                         0.142977       0.015788
+                                                         0.046761      -0.000019
+
+                          1       2    3s               12.015955       0.725622
+                                                         5.108150       0.644384
+                                                         2.048398      -0.157350
+                                                         0.832382      -0.853528
+                                                         0.352316       0.146068
+                                                         0.142977       0.153978
+                                                         0.046761       0.000658
+
+                          1       3    3px              12.015955       1.192141
+                                                         5.108150       1.354170
+                                                         2.048398       0.897267
+                                                         0.832382       0.408839
+                                                         0.352316       0.116648
+                                                         0.142977       0.022184
+                                                         0.046761       0.000308
+                          1       3    3py              12.015955       1.192141
+                                                         5.108150       1.354170
+                                                         2.048398       0.897267
+                                                         0.832382       0.408839
+                                                         0.352316       0.116648
+                                                         0.142977       0.022184
+                                                         0.046761       0.000308
+                          1       3    3pz              12.015955       1.192141
+                                                         5.108150       1.354170
+                                                         2.048398       0.897267
+                                                         0.832382       0.408839
+                                                         0.352316       0.116648
+                                                         0.142977       0.022184
+                                                         0.046761       0.000308
+
+                          1       4    4px              12.015955      -1.062381
+                                                         5.108150      -1.285791
+                                                         2.048398      -0.727000
+                                                         0.832382      -0.522764
+                                                         0.352316       0.182681
+                                                         0.142977       0.087560
+                                                         0.046761       0.000981
+                          1       4    4py              12.015955      -1.062381
+                                                         5.108150      -1.285791
+                                                         2.048398      -0.727000
+                                                         0.832382      -0.522764
+                                                         0.352316       0.182681
+                                                         0.142977       0.087560
+                                                         0.046761       0.000981
+                          1       4    4pz              12.015955      -1.062381
+                                                         5.108150      -1.285791
+                                                         2.048398      -0.727000
+                                                         0.832382      -0.522764
+                                                         0.352316       0.182681
+                                                         0.142977       0.087560
+                                                         0.046761       0.000981
+
+                          1       5    4dx2             12.015955       1.125955
+                                                         5.108150       1.160468
+                                                         2.048398       0.999335
+                                                         0.832382       0.756334
+                                                         0.352316       0.048604
+                                                         0.142977       0.010378
+                                                         0.046761      -0.000027
+                          1       5    4dxy             12.015955       1.950212
+                                                         5.108150       2.009990
+                                                         2.048398       1.730899
+                                                         0.832382       1.310009
+                                                         0.352316       0.084185
+                                                         0.142977       0.017974
+                                                         0.046761      -0.000046
+                          1       5    4dxz             12.015955       1.950212
+                                                         5.108150       2.009990
+                                                         2.048398       1.730899
+                                                         0.832382       1.310009
+                                                         0.352316       0.084185
+                                                         0.142977       0.017974
+                                                         0.046761      -0.000046
+                          1       5    4dy2             12.015955       1.125955
+                                                         5.108150       1.160468
+                                                         2.048398       0.999335
+                                                         0.832382       0.756334
+                                                         0.352316       0.048604
+                                                         0.142977       0.010378
+                                                         0.046761      -0.000027
+                          1       5    4dyz             12.015955       1.950212
+                                                         5.108150       2.009990
+                                                         2.048398       1.730899
+                                                         0.832382       1.310009
+                                                         0.352316       0.084185
+                                                         0.142977       0.017974
+                                                         0.046761      -0.000046
+                          1       5    4dz2             12.015955       1.125955
+                                                         5.108150       1.160468
+                                                         2.048398       0.999335
+                                                         0.832382       0.756334
+                                                         0.352316       0.048604
+                                                         0.142977       0.010378
+                                                         0.046761      -0.000027
+
+       Atomic covalent radius [Angstrom]:                                  0.730
+
+       Atomic van der Waals radius [Angstrom]:                             1.520
+
+     GTH Potential information for                                    GTH-PBE-q6
+
+       Description:                       Goedecker-Teter-Hutter pseudopotential
+                                           Goedecker et al., PRB 54, 1703 (1996)
+                                          Hartwigsen et al., PRB 58, 3641 (1998)
+                                                      Krack, TCA 114, 145 (2005)
+
+       Gaussian exponent of the core charge distribution:               8.360253
+       Electronic configuration (s p d ...):                               2   4
+
+       Parameters of the local part of the GTH pseudopotential:
+
+                          rloc        C1          C2          C3          C4
+                        0.244554  -16.667215    2.487311
+
+       Parameters of the non-local part of the GTH pseudopotential:
+
+                   l      r(l)      h(i,j,l)
+
+                   0    0.220956   18.337458
+                   1    0.211332
+
+  2. Atomic kind: H                                     Number of atoms:       2
+
+     Orbital Basis Set                                           DZVP-MOLOPT-GTH
+
+       Number of orbital shell sets:                                           1
+       Number of orbital shells:                                               3
+       Number of primitive Cartesian functions:                                7
+       Number of Cartesian basis functions:                                    5
+       Number of spherical basis functions:                                    5
+       Norm type:                                                              2
+
+       Normalised Cartesian orbitals:
+
+                        Set   Shell   Orbital            Exponent    Coefficient
+
+                          1       1    2s               11.478000       0.129129
+                                                         3.700759       0.177012
+                                                         1.446884       0.141285
+                                                         0.716815       0.245670
+                                                         0.247919       0.094768
+                                                         0.066918       0.004062
+                                                         0.021708      -0.000053
+
+                          1       2    3s               11.478000      -0.079256
+                                                         3.700759      -0.152992
+                                                         1.446884       0.015066
+                                                         0.716815      -0.331234
+                                                         0.247919       0.210690
+                                                         0.066918       0.058630
+                                                         0.021708      -0.003429
+
+                          1       3    3px              11.478000       0.325290
+                                                         3.700759       0.187466
+                                                         1.446884       0.443300
+                                                         0.716815       0.267738
+                                                         0.247919       0.088285
+                                                         0.066918       0.019092
+                                                         0.021708       0.000629
+                          1       3    3py              11.478000       0.325290
+                                                         3.700759       0.187466
+                                                         1.446884       0.443300
+                                                         0.716815       0.267738
+                                                         0.247919       0.088285
+                                                         0.066918       0.019092
+                                                         0.021708       0.000629
+                          1       3    3pz              11.478000       0.325290
+                                                         3.700759       0.187466
+                                                         1.446884       0.443300
+                                                         0.716815       0.267738
+                                                         0.247919       0.088285
+                                                         0.066918       0.019092
+                                                         0.021708       0.000629
+
+       Atomic covalent radius [Angstrom]:                                  0.320
+
+       Atomic van der Waals radius [Angstrom]:                             1.090
+
+     GTH Potential information for                                    GTH-PBE-q1
+
+       Description:                       Goedecker-Teter-Hutter pseudopotential
+                                           Goedecker et al., PRB 54, 1703 (1996)
+                                          Hartwigsen et al., PRB 58, 3641 (1998)
+                                                      Krack, TCA 114, 145 (2005)
+
+       Gaussian exponent of the core charge distribution:              12.500000
+       Electronic configuration (s p d ...):                                   1
+
+       Parameters of the local part of the GTH pseudopotential:
+
+                          rloc        C1          C2          C3          C4
+                        0.200000   -4.178900    0.724463
+
+
+ MOLECULE KIND INFORMATION
+
+
+ All atoms are their own molecule, skipping detailed information
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   2
+                             - Atoms:                                          3
+                             - Shell sets:                                     3
+                             - Shells:                                        11
+                             - Primitive Cartesian functions:                 21
+                             - Cartesian basis functions:                     24
+                             - Spherical basis functions:                     23
+
+  Maximum angular momentum of- Orbital basis functions:                        2
+                             - Local part of the GTH pseudopotential:          2
+                             - Non-local part of the GTH pseudopotential:      0
+
+
+ MODULE QUICKSTEP: ATOMIC COORDINATES IN ANGSTROM
+
+   Atom Kind Element         X             Y             Z       Z(eff)     Mass
+      1    1 O     8     -4.623863      5.307308     15.899317   6.0000  15.9994
+      2    2 H     1     -4.108076      5.849272     16.520242   1.0000   1.0079
+      3    2 H     1     -3.944830      4.852652     15.372397   1.0000   1.0079
+
+
+
+ SCF PARAMETERS         Density guess:                                   RESTART
+                        --------------------------------------------------------
+                        max_scf:                                             500
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-07
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        --------------------------------------------------------
+                        No outer SCF
+
+ PW_GRID| Information for grid number                                          5
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                    225.0
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -96      95                Points:         192
+ PW_GRID|   Bounds   2            -96      95                Points:         192
+ PW_GRID|   Bounds   3            -96      95                Points:         192
+ PW_GRID| Volume element (a.u.^3)  0.3218E-02     Volume (a.u.^3)     22775.6292
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                          1769472.0     1769472     1769472
+ PW_GRID|   G-Rays                                9216.0        9216        9216
+ PW_GRID|   Real Space Points                  1769472.0     1769472     1769472
+
+ PW_GRID| Information for grid number                                          6
+ PW_GRID| Number of the reference grid                                         5
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                     75.0
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -60      59                Points:         120
+ PW_GRID|   Bounds   2            -60      59                Points:         120
+ PW_GRID|   Bounds   3            -60      59                Points:         120
+ PW_GRID| Volume element (a.u.^3)  0.1318E-01     Volume (a.u.^3)     22775.6292
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                           432000.0      432120      431880
+ PW_GRID|   G-Rays                                3600.0        3601        3599
+ PW_GRID|   Real Space Points                   432000.0      432000      432000
+
+ PW_GRID| Information for grid number                                          7
+ PW_GRID| Number of the reference grid                                         5
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                     25.0
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -32      31                Points:          64
+ PW_GRID|   Bounds   2            -32      31                Points:          64
+ PW_GRID|   Bounds   3            -32      31                Points:          64
+ PW_GRID| Volume element (a.u.^3)  0.8688E-01     Volume (a.u.^3)     22775.6292
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                            65536.0       65600       65472
+ PW_GRID|   G-Rays                                1024.0        1025        1023
+ PW_GRID|   Real Space Points                    65536.0       65536       65536
+
+ PW_GRID| Information for grid number                                          8
+ PW_GRID| Number of the reference grid                                         5
+ PW_GRID| Grid distributed over                                     4 processors
+ PW_GRID| Real space group dimensions                                     4    1
+ PW_GRID| the grid is blocked:                                                NO
+ PW_GRID| Cutoff [a.u.]                                                      8.3
+ PW_GRID| spherical cutoff:                                                   NO
+ PW_GRID|   Bounds   1            -20      19                Points:          40
+ PW_GRID|   Bounds   2            -20      19                Points:          40
+ PW_GRID|   Bounds   3            -20      19                Points:          40
+ PW_GRID| Volume element (a.u.^3)  0.3559         Volume (a.u.^3)     22775.6292
+ PW_GRID| Grid span                                                    FULLSPACE
+ PW_GRID|   Distribution                         Average         Max         Min
+ PW_GRID|   G-Vectors                            16000.0       16040       15960
+ PW_GRID|   G-Rays                                 400.0         401         399
+ PW_GRID|   Real Space Points                    16000.0       16000       16000
+
+ POISSON| Solver                                                        PERIODIC
+ POISSON| Periodicity                                                        XYZ
+
+ *** WARNING in pw_env_methods.F:742 :: The selected periodicities in the ***
+ *** sections &CELL and &POISSON do not match                             ***
+
+
+ RS_GRID| Information for grid number                                          5
+ RS_GRID|   Bounds   1            -96      95                Points:         192
+ RS_GRID|   Bounds   2            -96      95                Points:         192
+ RS_GRID|   Bounds   3            -96      95                Points:         192
+ RS_GRID| Real space distribution over                                  4 groups
+ RS_GRID| Real space distribution along direction                              3
+ RS_GRID| Border size                                                         24
+ RS_GRID|   Distribution                         Average         Max         Min
+ RS_GRID|   Planes                                  96.0          96          96
+
+ RS_GRID| Information for grid number                                          6
+ RS_GRID|   Bounds   1            -60      59                Points:         120
+ RS_GRID|   Bounds   2            -60      59                Points:         120
+ RS_GRID|   Bounds   3            -60      59                Points:         120
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ RS_GRID| Information for grid number                                          7
+ RS_GRID|   Bounds   1            -32      31                Points:          64
+ RS_GRID|   Bounds   2            -32      31                Points:          64
+ RS_GRID|   Bounds   3            -32      31                Points:          64
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ RS_GRID| Information for grid number                                          8
+ RS_GRID|   Bounds   1            -20      19                Points:          40
+ RS_GRID|   Bounds   2            -20      19                Points:          40
+ RS_GRID|   Bounds   3            -20      19                Points:          40
+ RS_GRID| Real space fully replicated
+ RS_GRID| Group size                                                           1
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Extrapolation method: initial_guess
+
+ *** WARNING in qs_initial_guess.F:306 :: User requested to restart the    ***
+ *** wavefunction from the file named: h2o_freq-r-0-RESTART.wfn. This file ***
+ *** does not exist. Please check the existence of the file or change      ***
+ *** properly the value of the keyword WFN_RESTART_FILE_NAME. Calculation  ***
+ *** continues using ATOMIC GUESS.                                         ***
+
+
+ Atomic guess: The first density matrix is obtained in terms of atomic orbitals
+               and electronic configurations assigned to each atomic kind
+
+ Guess for atomic kind: O
+
+ Electronic structure
+    Total number of core electrons                                          2.00
+    Total number of valence electrons                                       6.00
+    Total number of electrons                                               8.00
+    Multiplicity                                                   not specified
+    S   [  2.00] 2.00
+    P      4.00
+
+
+ *******************************************************************************
+                  Iteration          Convergence                     Energy [au]
+ *******************************************************************************
+                          1        0.708315                     -15.576645311500
+                          2        0.608879                     -15.587933561584
+                          3        0.102828E-01                 -15.656849565404
+                          4        0.113889E-02                 -15.656866888140
+                          5        0.434197E-03                 -15.656867072159
+                          6        0.263771E-03                 -15.656867091904
+                          7        0.478536E-06                 -15.656867103452
+
+ Energy components [Hartree]           Total Energy ::          -15.656867103452
+                                        Band Energy ::           -3.000198112285
+                                     Kinetic Energy ::           11.759971203220
+                                   Potential Energy ::          -27.416838306672
+                                      Virial (-V/T) ::            2.331369510426
+                                        Core Energy ::          -26.140716385623
+                                          XC Energy ::           -3.154051012914
+                                     Coulomb Energy ::           13.637900295084
+                       Total Pseudopotential Energy ::          -37.935781716540
+                       Local Pseudopotential Energy ::          -39.218907440693
+                    Nonlocal Pseudopotential Energy ::            1.283125724153
+                                        Confinement ::            0.350941276976
+
+ Orbital energies  State     L     Occupation   Energy[a.u.]          Energy[eV]
+
+                       1     0          2.000      -0.864471          -23.523463
+
+                       1     1          4.000      -0.317814           -8.648154
+
+
+ Total Electron Density at R=0:                                         0.000068
+
+ Guess for atomic kind: H
+
+ Electronic structure
+    Total number of core electrons                                          0.00
+    Total number of valence electrons                                       1.00
+    Total number of electrons                                               1.00
+    Multiplicity                                                   not specified
+    S      1.00
+
+
+ *******************************************************************************
+                  Iteration          Convergence                     Energy [au]
+ *******************************************************************************
+                          1        0.437545E-02                  -0.424159432110
+                          2        0.531356E-03                  -0.424178438213
+                          3        0.259176E-06                  -0.424178722480
+
+ Energy components [Hartree]           Total Energy ::           -0.424178722480
+                                        Band Energy ::           -0.199015229016
+                                     Kinetic Energy ::            0.464007633961
+                                   Potential Energy ::           -0.888186356441
+                                      Virial (-V/T) ::            1.914163240935
+                                        Core Energy ::           -0.479160803564
+                                          XC Energy ::           -0.244352904054
+                                     Coulomb Energy ::            0.299334985138
+                       Total Pseudopotential Energy ::           -0.962295316385
+                       Local Pseudopotential Energy ::           -0.962295316385
+                    Nonlocal Pseudopotential Energy ::            0.000000000000
+                                        Confinement ::            0.191268788606
+
+ Orbital energies  State     L     Occupation   Energy[a.u.]          Energy[eV]
+
+                       1     0          1.000      -0.199015           -5.415480
+
+
+ Total Electron Density at R=0:                                         0.242907
+ Re-scaling the density matrix to get the right number of electrons
+                  # Electrons              Trace(P)               Scaling factor
+                            8                 8.000                        1.000
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    1.6     0.41259650       -16.4184625353 -1.64E+01
+     2 OT DIIS     0.80E-01    1.3     0.23487606       -17.0455242980 -6.27E-01
+     3 OT DIIS     0.80E-01    1.0     0.16443955       -17.1315995879 -8.61E-02
+     4 OT DIIS     0.80E-01    1.0     0.05048617       -17.1942942578 -6.27E-02
+     5 OT DIIS     0.80E-01    1.1     0.02356915       -17.2148576097 -2.06E-02
+     6 OT DIIS     0.80E-01    1.2     0.00846471       -17.2203641690 -5.51E-03
+     7 OT DIIS     0.80E-01    1.2     0.00444122       -17.2208762089 -5.12E-04
+     8 OT DIIS     0.80E-01    1.2     0.00160829       -17.2209845484 -1.08E-04
+     9 OT DIIS     0.80E-01    1.0     0.00088356       -17.2210034644 -1.89E-05
+    10 OT DIIS     0.80E-01    0.9     0.00028237       -17.2210073875 -3.92E-06
+    11 OT DIIS     0.80E-01    1.0     0.00013673       -17.2210081945 -8.07E-07
+    12 OT DIIS     0.80E-01    1.1     0.00006395       -17.2210083258 -1.31E-07
+    13 OT DIIS     0.80E-01    1.2     0.00003431       -17.2210083492 -2.33E-08
+    14 OT DIIS     0.80E-01    1.2     0.00001203       -17.2210083618 -1.26E-08
+    15 OT DIIS     0.80E-01    1.0     0.00000445       -17.2210083634 -1.63E-09
+    16 OT DIIS     0.80E-01    1.0     0.00000182       -17.2210083636 -1.96E-10
+    17 OT DIIS     0.80E-01    1.0     0.00000065       -17.2210083637 -3.38E-11
+    18 OT DIIS     0.80E-01    1.0     0.00000027       -17.2210083637 -4.31E-12
+    19 OT DIIS     0.80E-01    1.3     0.00000011       -17.2210083637 -7.00E-13
+    20 OT DIIS     0.80E-01    1.1     0.00000006       -17.2210083637 -1.31E-13
+
+  *** SCF run converged in    20 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999995        0.0000000005
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000002
+  Total charge density g-space grids:           0.0000000002
+
+  Overlap energy of the core charge distribution:               0.00000004179762
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86771094119262
+  Hartree energy:                                              18.48188183089618
+  Exchange-correlation energy:                                 -4.22344224294939
+  Dispersion energy:                                           -0.00000393786958
+
+  Total energy:                                               -17.22100836367020
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.384863                             -0.384863
+       2     H        2          0.807533                              0.192467
+       3     H        2          0.807605                              0.192395
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.221008363670247
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 0
+
+  B(1) =   1.000000
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    1.0     0.00069609       -17.2209941244 -1.72E+01
+     2 OT DIIS     0.80E-01    1.0     0.00041121       -17.2209968841 -2.76E-06
+     3 OT DIIS     0.80E-01    1.0     0.00016089       -17.2209983909 -1.51E-06
+     4 OT DIIS     0.80E-01    0.9     0.00005662       -17.2209986594 -2.68E-07
+     5 OT DIIS     0.80E-01    1.0     0.00001439       -17.2209986929 -3.35E-08
+     6 OT DIIS     0.80E-01    1.1     0.00000448       -17.2209986951 -2.16E-09
+     7 OT DIIS     0.80E-01    1.2     0.00000148       -17.2209986953 -2.37E-10
+     8 OT DIIS     0.80E-01    1.0     0.00000038       -17.2209986954 -2.88E-11
+     9 OT DIIS     0.80E-01    0.9     0.00000022       -17.2209986954 -1.17E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000007       -17.2209986954 -5.79E-13
+
+  *** SCF run converged in    10 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999996        0.0000000004
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000001
+  Total charge density g-space grids:           0.0000000001
+
+  Overlap energy of the core charge distribution:               0.00000003959404
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86300602902847
+  Hartree energy:                                              18.48522781075816
+  Exchange-correlation energy:                                 -4.22207363461473
+  Dispersion energy:                                           -0.00000394339175
+
+  Total energy:                                               -17.22099869536345
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.386295                             -0.386295
+       2     H        2          0.807457                              0.192543
+       3     H        2          0.806248                              0.193752
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220998695363491
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 0
+
+  B(1) =   2.000000
+  B(2) =  -1.000000
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    1.0     0.00103387       -17.2209853782 -1.72E+01
+     2 OT DIIS     0.80E-01    1.2     0.00065720       -17.2209917112 -6.33E-06
+     3 OT DIIS     0.80E-01    0.9     0.00023172       -17.2209961010 -4.39E-06
+     4 OT DIIS     0.80E-01    0.9     0.00009258       -17.2209966808 -5.80E-07
+     5 OT DIIS     0.80E-01    0.9     0.00002293       -17.2209967721 -9.13E-08
+     6 OT DIIS     0.80E-01    1.0     0.00000824       -17.2209967779 -5.83E-09
+     7 OT DIIS     0.80E-01    1.1     0.00000276       -17.2209967788 -8.75E-10
+     8 OT DIIS     0.80E-01    1.2     0.00000057       -17.2209967789 -9.84E-11
+     9 OT DIIS     0.80E-01    0.9     0.00000034       -17.2209967789 -2.39E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000009       -17.2209967789 -1.33E-12
+
+  *** SCF run converged in    10 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000001
+  Total charge density g-space grids:           0.0000000001
+
+  Overlap energy of the core charge distribution:               0.00000003962383
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86304378403174
+  Hartree energy:                                              18.48520112511123
+  Exchange-correlation energy:                                 -4.22208278757913
+  Dispersion energy:                                           -0.00000394336571
+
+  Total energy:                                               -17.22099677891569
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.386278                             -0.386278
+       2     H        2          0.807593                              0.192407
+       3     H        2          0.806129                              0.193871
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220996778915779
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 1
+
+  B(1) =   2.500000
+  B(2) =  -2.000000
+  B(3) =   0.500000
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00140062       -17.2209724373 -1.72E+01
+     2 OT DIIS     0.80E-01    1.0     0.00090516       -17.2209841834 -1.17E-05
+     3 OT DIIS     0.80E-01    0.9     0.00029325       -17.2209928650 -8.68E-06
+     4 OT DIIS     0.80E-01    1.0     0.00012029       -17.2209937777 -9.13E-07
+     5 OT DIIS     0.80E-01    1.2     0.00002991       -17.2209939303 -1.53E-07
+     6 OT DIIS     0.80E-01    1.0     0.00001082       -17.2209939405 -1.03E-08
+     7 OT DIIS     0.80E-01    1.2     0.00000344       -17.2209939421 -1.54E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000072       -17.2209939422 -1.47E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000045       -17.2209939422 -3.61E-12
+    10 OT DIIS     0.80E-01    1.1     0.00000012       -17.2209939422 -2.29E-12
+    11 OT DIIS     0.80E-01    1.2     0.00000005       -17.2209939422 -1.28E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003838041
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86044244629739
+  Hartree energy:                                              18.48705395514944
+  Exchange-correlation energy:                                 -4.22133144407358
+  Dispersion energy:                                           -0.00000394124441
+
+  Total energy:                                               -17.22099394222840
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387066                             -0.387066
+       2     H        2          0.806230                              0.193770
+       3     H        2          0.806704                              0.193296
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220993942228429
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 2
+
+  B(1) =   2.800000
+  B(2) =  -2.800000
+  B(3) =   1.200000
+  B(4) =  -0.200000
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00170073       -17.2209662576 -1.72E+01
+     2 OT DIIS     0.80E-01    1.1     0.00107436       -17.2209834268 -1.72E-05
+     3 OT DIIS     0.80E-01    1.0     0.00033973       -17.2209952833 -1.19E-05
+     4 OT DIIS     0.80E-01    1.2     0.00014258       -17.2209964648 -1.18E-06
+     5 OT DIIS     0.80E-01    1.0     0.00003649       -17.2209966795 -2.15E-07
+     6 OT DIIS     0.80E-01    1.1     0.00001358       -17.2209966941 -1.45E-08
+     7 OT DIIS     0.80E-01    1.2     0.00000432       -17.2209966964 -2.36E-09
+     8 OT DIIS     0.80E-01    1.0     0.00000102       -17.2209966967 -2.40E-10
+     9 OT DIIS     0.80E-01    1.0     0.00000059       -17.2209966967 -8.48E-12
+    10 OT DIIS     0.80E-01    1.2     0.00000017       -17.2209966967 -3.98E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000008       -17.2209966967 -2.77E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003833142
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86039237124653
+  Hartree energy:                                              18.48706026094699
+  Exchange-correlation energy:                                 -4.22129039213690
+  Dispersion energy:                                           -0.00000397832305
+
+  Total energy:                                               -17.22099669667266
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387191                             -0.387191
+       2     H        2          0.806151                              0.193849
+       3     H        2          0.806657                              0.193343
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220996696672721
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00176733       -17.2209621391 -1.72E+01
+     2 OT DIIS     0.80E-01    1.0     0.00114405       -17.2209809133 -1.88E-05
+     3 OT DIIS     0.80E-01    1.2     0.00033213       -17.2209949978 -1.41E-05
+     4 OT DIIS     0.80E-01    1.3     0.00012780       -17.2209961382 -1.14E-06
+     5 OT DIIS     0.80E-01    1.0     0.00003858       -17.2209963054 -1.67E-07
+     6 OT DIIS     0.80E-01    1.0     0.00001486       -17.2209963217 -1.63E-08
+     7 OT DIIS     0.80E-01    0.9     0.00000424       -17.2209963246 -2.85E-09
+     8 OT DIIS     0.80E-01    1.0     0.00000112       -17.2209963248 -2.22E-10
+     9 OT DIIS     0.80E-01    1.1     0.00000064       -17.2209963248 -1.07E-11
+    10 OT DIIS     0.80E-01    1.2     0.00000018       -17.2209963248 -4.79E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000008       -17.2209963248 -2.95E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003818444
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86006830228112
+  Hartree energy:                                              18.48728738691560
+  Exchange-correlation energy:                                 -4.22119307189834
+  Dispersion energy:                                           -0.00000398356004
+
+  Total energy:                                               -17.22099632481487
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387304                             -0.387304
+       2     H        2          0.806051                              0.193949
+       3     H        2          0.806645                              0.193355
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220996324814934
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.8     0.00160886       -17.2209632579 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00106583       -17.2209790113 -1.58E-05
+     3 OT DIIS     0.80E-01    0.9     0.00027206       -17.2209918256 -1.28E-05
+     4 OT DIIS     0.80E-01    0.9     0.00007989       -17.2209926118 -7.86E-07
+     5 OT DIIS     0.80E-01    1.0     0.00003500       -17.2209926737 -6.19E-08
+     6 OT DIIS     0.80E-01    1.0     0.00001165       -17.2209926880 -1.43E-08
+     7 OT DIIS     0.80E-01    0.9     0.00000388       -17.2209926897 -1.66E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000099       -17.2209926898 -1.89E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000059       -17.2209926899 -7.97E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000013       -17.2209926899 -4.10E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000007       -17.2209926899 -1.17E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003808029
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.85977333014484
+  Hartree energy:                                              18.48752256952918
+  Exchange-correlation energy:                                 -4.22112967843455
+  Dispersion energy:                                           -0.00000395244063
+
+  Total energy:                                               -17.22099268985853
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387302                             -0.387302
+       2     H        2          0.806790                              0.193210
+       3     H        2          0.805908                              0.194092
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220992689858587
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00171979       -17.2209658236 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00108063       -17.2209833789 -1.76E-05
+     3 OT DIIS     0.80E-01    0.9     0.00031689       -17.2209953354 -1.20E-05
+     4 OT DIIS     0.80E-01    0.9     0.00013935       -17.2209963278 -9.92E-07
+     5 OT DIIS     0.80E-01    0.9     0.00003736       -17.2209965352 -2.07E-07
+     6 OT DIIS     0.80E-01    1.0     0.00001193       -17.2209965506 -1.54E-08
+     7 OT DIIS     0.80E-01    1.2     0.00000380       -17.2209965523 -1.66E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000105       -17.2209965525 -1.78E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000061       -17.2209965525 -9.52E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000018       -17.2209965525 -4.33E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000009       -17.2209965525 -2.98E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000004028803
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86450644013641
+  Hartree energy:                                              18.48418484379447
+  Exchange-correlation energy:                                 -4.22252896995053
+  Dispersion energy:                                           -0.00000391002840
+
+  Total energy:                                               -17.22099655249767
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.385736                             -0.385736
+       2     H        2          0.806928                              0.193072
+       3     H        2          0.807336                              0.192664
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.107                        -1.107
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220996552497780
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00183344       -17.2209624474 -1.72E+01
+     2 OT DIIS     0.80E-01    1.0     0.00111651       -17.2209819853 -1.95E-05
+     3 OT DIIS     0.80E-01    1.1     0.00039229       -17.2209938343 -1.18E-05
+     4 OT DIIS     0.80E-01    1.1     0.00016187       -17.2209954152 -1.58E-06
+     5 OT DIIS     0.80E-01    0.9     0.00003850       -17.2209956969 -2.82E-07
+     6 OT DIIS     0.80E-01    1.1     0.00001219       -17.2209957128 -1.59E-08
+     7 OT DIIS     0.80E-01    1.1     0.00000362       -17.2209957145 -1.71E-09
+     8 OT DIIS     0.80E-01    1.0     0.00000103       -17.2209957147 -1.55E-10
+     9 OT DIIS     0.80E-01    1.1     0.00000059       -17.2209957147 -8.06E-12
+    10 OT DIIS     0.80E-01    1.2     0.00000024       -17.2209957147 -3.69E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000009       -17.2209957147 -6.68E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000004043746
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86480545613544
+  Hartree energy:                                              18.48397649680809
+  Exchange-correlation energy:                                 -4.22261880640854
+  Dispersion energy:                                           -0.00000390490201
+
+  Total energy:                                               -17.22099571466722
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.385630                             -0.385630
+       2     H        2          0.806940                              0.193060
+       3     H        2          0.807430                              0.192570
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.107                        -1.107
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220995714667310
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.8     0.00138640       -17.2209543650 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00093798       -17.2209661802 -1.18E-05
+     3 OT DIIS     0.80E-01    1.0     0.00021023       -17.2209764854 -1.03E-05
+     4 OT DIIS     0.80E-01    1.1     0.00005640       -17.2209769504 -4.65E-07
+     5 OT DIIS     0.80E-01    0.9     0.00002971       -17.2209769793 -2.89E-08
+     6 OT DIIS     0.80E-01    0.9     0.00000855       -17.2209769899 -1.06E-08
+     7 OT DIIS     0.80E-01    0.9     0.00000318       -17.2209769907 -8.48E-10
+     8 OT DIIS     0.80E-01    1.0     0.00000083       -17.2209769909 -1.27E-10
+     9 OT DIIS     0.80E-01    1.1     0.00000049       -17.2209769909 -5.49E-12
+    10 OT DIIS     0.80E-01    1.1     0.00000010       -17.2209769909 -2.75E-12
+
+  *** SCF run converged in    10 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999999        0.0000000001
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:       -0.0000000001
+  Total charge density g-space grids:          -0.0000000001
+
+  Overlap energy of the core charge distribution:               0.00000003708575
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.85756652054655
+  Hartree energy:                                              18.48909952374270
+  Exchange-correlation energy:                                 -4.22048412570033
+  Dispersion energy:                                           -0.00000394980410
+
+  Total energy:                                               -17.22097699086708
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387943                             -0.387943
+       2     H        2          0.806174                              0.193826
+       3     H        2          0.805884                              0.194116
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220976990867147
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00199848       -17.2209527933 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00115371       -17.2209750065 -2.22E-05
+     3 OT DIIS     0.80E-01    1.0     0.00053375       -17.2209861059 -1.11E-05
+     4 OT DIIS     0.80E-01    1.0     0.00016304       -17.2209891559 -3.05E-06
+     5 OT DIIS     0.80E-01    1.0     0.00004088       -17.2209894406 -2.85E-07
+     6 OT DIIS     0.80E-01    1.1     0.00001265       -17.2209894578 -1.72E-08
+     7 OT DIIS     0.80E-01    1.2     0.00000346       -17.2209894597 -1.89E-09
+     8 OT DIIS     0.80E-01    1.0     0.00000119       -17.2209894598 -1.39E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000055       -17.2209894598 -9.43E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000030       -17.2209894598 -2.80E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000008       -17.2209894598 -1.13E-12
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999998        0.0000000002
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:       -0.0000000000
+  Total charge density g-space grids:          -0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003924451
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86226170614567
+  Hartree energy:                                              18.48575777763866
+  Exchange-correlation energy:                                 -4.22185004187286
+  Dispersion energy:                                           -0.00000394426159
+
+  Total energy:                                               -17.22098945984325
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.386515                             -0.386515
+       2     H        2          0.806249                              0.193751
+       3     H        2          0.807236                              0.192764
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220989459843310
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    1.0     0.00235241       -17.2209437119 -1.72E+01
+     2 OT DIIS     0.80E-01    1.0     0.00134733       -17.2209744956 -3.08E-05
+     3 OT DIIS     0.80E-01    1.1     0.00059569       -17.2209896477 -1.52E-05
+     4 OT DIIS     0.80E-01    1.1     0.00018941       -17.2209933494 -3.70E-06
+     5 OT DIIS     0.80E-01    0.9     0.00004632       -17.2209937276 -3.78E-07
+     6 OT DIIS     0.80E-01    1.0     0.00001398       -17.2209937495 -2.19E-08
+     7 OT DIIS     0.80E-01    1.2     0.00000439       -17.2209937518 -2.28E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000155       -17.2209937520 -2.38E-10
+     9 OT DIIS     0.80E-01    1.0     0.00000068       -17.2209937520 -1.65E-11
+    10 OT DIIS     0.80E-01    1.1     0.00000037       -17.2209937520 -4.28E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000010       -17.2209937520 -1.69E-12
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003924696
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86223756611920
+  Hartree energy:                                              18.48577541911860
+  Exchange-correlation energy:                                 -4.22184783546128
+  Dispersion energy:                                           -0.00000394430211
+
+  Total energy:                                               -17.22099375201629
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.386530                             -0.386530
+       2     H        2          0.806115                              0.193885
+       3     H        2          0.807354                              0.192646
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220993752016394
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.8     0.00215652       -17.2209506661 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00134946       -17.2209778277 -2.72E-05
+     3 OT DIIS     0.80E-01    1.1     0.00055375       -17.2209953511 -1.75E-05
+     4 OT DIIS     0.80E-01    1.1     0.00019394       -17.2209987979 -3.45E-06
+     5 OT DIIS     0.80E-01    0.9     0.00004686       -17.2209991966 -3.99E-07
+     6 OT DIIS     0.80E-01    0.9     0.00001779       -17.2209992202 -2.36E-08
+     7 OT DIIS     0.80E-01    0.9     0.00000555       -17.2209992244 -4.18E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000137       -17.2209992248 -3.84E-10
+     9 OT DIIS     0.80E-01    1.1     0.00000073       -17.2209992248 -1.21E-11
+    10 OT DIIS     0.80E-01    1.2     0.00000035       -17.2209992248 -5.12E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000008       -17.2209992248 -1.42E-12
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000004041699
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86482726606640
+  Hartree energy:                                              18.48392753358121
+  Exchange-correlation energy:                                 -4.22259512164973
+  Dispersion energy:                                           -0.00000394646443
+
+  Total energy:                                               -17.22099922478722
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.385744                             -0.385744
+       2     H        2          0.807479                              0.192521
+       3     H        2          0.806777                              0.193223
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220999224787292
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.8     0.00208892       -17.2209498779 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00132629       -17.2209757882 -2.59E-05
+     3 OT DIIS     0.80E-01    0.9     0.00043885       -17.2209938575 -1.81E-05
+     4 OT DIIS     0.80E-01    0.9     0.00017920       -17.2209958806 -2.02E-06
+     5 OT DIIS     0.80E-01    0.9     0.00004474       -17.2209962183 -3.38E-07
+     6 OT DIIS     0.80E-01    0.9     0.00001686       -17.2209962401 -2.18E-08
+     7 OT DIIS     0.80E-01    1.0     0.00000525       -17.2209962438 -3.68E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000125       -17.2209962442 -3.49E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000073       -17.2209962442 -1.18E-11
+    10 OT DIIS     0.80E-01    0.9     0.00000024       -17.2209962442 -5.74E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000009       -17.2209962442 -6.04E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000004047147
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86487836360481
+  Hartree energy:                                              18.48392091858868
+  Exchange-correlation energy:                                 -4.22263666051299
+  Dispersion energy:                                           -0.00000390959746
+
+  Total energy:                                               -17.22099624418314
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.385621                             -0.385621
+       2     H        2          0.807555                              0.192445
+       3     H        2          0.806824                              0.193176
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.107                        -1.107
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220996244183237
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00177069       -17.2209609747 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00114553       -17.2209798128 -1.88E-05
+     3 OT DIIS     0.80E-01    0.9     0.00033408       -17.2209939163 -1.41E-05
+     4 OT DIIS     0.80E-01    0.9     0.00012908       -17.2209950703 -1.15E-06
+     5 OT DIIS     0.80E-01    0.9     0.00003857       -17.2209952409 -1.71E-07
+     6 OT DIIS     0.80E-01    1.0     0.00001493       -17.2209952572 -1.63E-08
+     7 OT DIIS     0.80E-01    1.1     0.00000426       -17.2209952601 -2.88E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000111       -17.2209952603 -2.25E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000065       -17.2209952604 -1.04E-11
+    10 OT DIIS     0.80E-01    0.9     0.00000018       -17.2209952604 -4.84E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000008       -17.2209952604 -3.02E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000004063666
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86520669683814
+  Hartree energy:                                              18.48369181404362
+  Exchange-correlation energy:                                 -4.22273491069853
+  Dispersion energy:                                           -0.00000390443874
+
+  Total energy:                                               -17.22099526035651
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.385506                             -0.385506
+       2     H        2          0.807658                              0.192342
+       3     H        2          0.806837                              0.193163
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.107                        -1.107
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220995260356570
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00161420       -17.2209684862 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00106920       -17.2209843449 -1.59E-05
+     3 OT DIIS     0.80E-01    1.1     0.00027235       -17.2209972426 -1.29E-05
+     4 OT DIIS     0.80E-01    1.1     0.00007425       -17.2209980385 -7.96E-07
+     5 OT DIIS     0.80E-01    0.9     0.00003473       -17.2209980910 -5.25E-08
+     6 OT DIIS     0.80E-01    1.1     0.00001153       -17.2209981050 -1.41E-08
+     7 OT DIIS     0.80E-01    1.1     0.00000386       -17.2209981067 -1.62E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000099       -17.2209981068 -1.87E-10
+     9 OT DIIS     0.80E-01    1.1     0.00000059       -17.2209981069 -8.10E-12
+    10 OT DIIS     0.80E-01    1.1     0.00000013       -17.2209981069 -4.12E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000007       -17.2209981069 -1.14E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000004075557
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86550506299023
+  Hartree energy:                                              18.48345455424138
+  Exchange-correlation energy:                                 -4.22279883282072
+  Dispersion energy:                                           -0.00000393528609
+
+  Total energy:                                               -17.22099810685727
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.385504                             -0.385504
+       2     H        2          0.806915                              0.193085
+       3     H        2          0.807582                              0.192418
+ # Total charge                              8.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220998106857337
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.8     0.00172309       -17.2209665655 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00108378       -17.2209842015 -1.76E-05
+     3 OT DIIS     0.80E-01    1.0     0.00031445       -17.2209962538 -1.21E-05
+     4 OT DIIS     0.80E-01    1.2     0.00013714       -17.2209972307 -9.77E-07
+     5 OT DIIS     0.80E-01    0.9     0.00003716       -17.2209974311 -2.00E-07
+     6 OT DIIS     0.80E-01    0.9     0.00001181       -17.2209974464 -1.52E-08
+     7 OT DIIS     0.80E-01    0.9     0.00000376       -17.2209974480 -1.62E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000102       -17.2209974482 -1.74E-10
+     9 OT DIIS     0.80E-01    1.1     0.00000060       -17.2209974482 -8.27E-12
+    10 OT DIIS     0.80E-01    1.2     0.00000018       -17.2209974482 -4.31E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000009       -17.2209974482 -3.06E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003849752
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86076049307234
+  Hartree energy:                                              18.48679822282915
+  Exchange-correlation energy:                                 -4.22139722796137
+  Dispersion energy:                                           -0.00000397788415
+
+  Total energy:                                               -17.22099744818415
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387078                             -0.387078
+       2     H        2          0.806776                              0.193224
+       3     H        2          0.806146                              0.193854
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220997448184246
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.8     0.00183524       -17.2209638589 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00111728       -17.2209834283 -1.96E-05
+     3 OT DIIS     0.80E-01    0.9     0.00039431       -17.2209952848 -1.19E-05
+     4 OT DIIS     0.80E-01    0.9     0.00016254       -17.2209968826 -1.60E-06
+     5 OT DIIS     0.80E-01    0.9     0.00003872       -17.2209971670 -2.84E-07
+     6 OT DIIS     0.80E-01    0.9     0.00001231       -17.2209971831 -1.61E-08
+     7 OT DIIS     0.80E-01    0.9     0.00000368       -17.2209971848 -1.74E-09
+     8 OT DIIS     0.80E-01    0.9     0.00000105       -17.2209971850 -1.62E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000059       -17.2209971850 -8.95E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000025       -17.2209971850 -3.66E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000009       -17.2209971850 -7.18E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003836212
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86046468582998
+  Hartree energy:                                              18.48700515644413
+  Exchange-correlation energy:                                 -4.22130808582960
+  Dispersion energy:                                           -0.00000398308691
+
+  Total energy:                                               -17.22099718501793
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.387183                             -0.387183
+       2     H        2          0.806764                              0.193236
+       3     H        2          0.806053                              0.193947
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220997185018053
+
+ Number of electrons:                                                          8
+ Number of occupied orbitals:                                                  4
+ Number of molecular orbitals:                                                 4
+
+ Number of orbital functions:                                                 23
+ Number of independent orbital functions:                                     23
+
+ Parameters for the always stable predictor-corrector (ASPC) method:
+
+  ASPC order: 3
+
+  B(1) =   3.000000
+  B(2) =  -3.428571
+  B(3) =   1.928571
+  B(4) =  -0.571429
+  B(5) =   0.071429
+
+ Extrapolation method: ASPC
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : DIIS                : direct inversion
+                                         in the iterative subspace
+                                         using   7 DIIS vectors
+                                         safer DIIS on
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Precond_solver : DEFAULT
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT DIIS     0.80E-01    0.9     0.00146655       -17.2209739781 -1.72E+01
+     2 OT DIIS     0.80E-01    0.9     0.00097602       -17.2209870584 -1.31E-05
+     3 OT DIIS     0.80E-01    0.9     0.00026592       -17.2209977488 -1.07E-05
+     4 OT DIIS     0.80E-01    0.9     0.00011168       -17.2209984820 -7.33E-07
+     5 OT DIIS     0.80E-01    0.9     0.00003317       -17.2209986104 -1.28E-07
+     6 OT DIIS     0.80E-01    1.1     0.00001061       -17.2209986230 -1.26E-08
+     7 OT DIIS     0.80E-01    1.1     0.00000336       -17.2209986244 -1.35E-09
+     8 OT DIIS     0.80E-01    1.0     0.00000094       -17.2209986245 -1.39E-10
+     9 OT DIIS     0.80E-01    0.9     0.00000054       -17.2209986245 -7.50E-12
+    10 OT DIIS     0.80E-01    0.9     0.00000014       -17.2209986245 -3.30E-12
+    11 OT DIIS     0.80E-01    0.9     0.00000007       -17.2209986245 -1.81E-13
+
+  *** SCF run converged in    11 steps ***
+
+
+  Electronic density on regular grids:         -7.9999999997        0.0000000003
+  Core density on regular grids:                7.9999999997       -0.0000000003
+  Total charge density on r-space grids:        0.0000000000
+  Total charge density g-space grids:           0.0000000000
+
+  Overlap energy of the core charge distribution:               0.00000003937495
+  Self energy of the core charge distribution:                -44.34715499673765
+  Core Hamiltonian energy:                                     12.86263416743101
+  Hartree energy:                                              18.48548979590532
+  Exchange-correlation energy:                                 -4.22196368671455
+  Dispersion energy:                                           -0.00000394379119
+
+  Total energy:                                               -17.22099862453211
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     O        1          6.386407                             -0.386407
+       2     H        2          0.806852                              0.193148
+       3     H        2          0.806741                              0.193259
+ # Total charge                              8.000000                 -0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       O      1       6.000          7.108                        -1.108
+      2       H      2       1.000          0.440                         0.560
+      3       H      2       1.000          0.440                         0.560
+
+  Total Charge                                                            0.012
+ !-----------------------------------------------------------------------------!
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [a.u.]:              -17.220998624532172
+
+ -------------------------------------------------------------------------------
+ ----                             MULTIGRID INFO                            ----
+ -------------------------------------------------------------------------------
+ count for grid        1:          30005          cutoff [a.u.]          225.00
+ count for grid        2:          14520          cutoff [a.u.]           75.00
+ count for grid        3:           7237          cutoff [a.u.]           25.00
+ count for grid        4:           4839          cutoff [a.u.]            8.33
+ total gridlevel count  :          56601
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group                4
+ MP_Bcast             2654                 189751.
+ MP_Allreduce         8000                    145.
+ MP_Sync                24
+ MP_Alltoall          4712               65584925.
+ MP_SendRecv          2334                1235657.
+ MP_ISendRecv         2106                1369429.
+ MP_Wait              6458
+ MP_comm_split          20
+ MP_ISend             3264                4718592.
+ MP_IRecv             3264                4718592.
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2024.1, the CP2K developers group (2024).
+ CP2K is freely available from https://www.cp2k.org/ .
+
+ Kuehne,Thomas D.; Iannuzzi,Marcella; Del Ben,Mauro;
+ Rybkin,Vladimir V.; Seewald,Patrick; Stein,Frederick; Laino,Teodoro;
+ Khaliullin,Rustam Z.; Schuett,Ole; Schiffmann,Florian; Golze,Dorothea;
+ Wilhelm,Jan; Chulkov,Sergey; Bani-Hashemian,Mohammad Hossein;
+ Weber,Valery; Borstnik,Urban; Taillefumier,Mathieu;
+ Jakobovits,Alice Shoshana; Lazzaro,Alfio; Pabst,Hans; Mueller,Tiziano;
+ Schade,Robert; Guidon,Manuel; Andermatt,Samuel; Holmberg,Nico;
+ Schenter,Gregory K.; Hehn,Anna; Bussy,Augustin; Belleflamme,Fabian;
+ Tabacchi,Gloria; Gloess,Andreas; Lass,Michael; Bethune,Iain;
+ Mundy,Christopher J.; Plessl,Christian; Watkins,Matt;
+ VandeVondele,Joost; Krack,Matthias; Hutter,Juerg. 
+ The Journal of Chemical Physics, 152 (19), (2020). 
+ CP2K: An electronic structure and molecular dynamics software package -
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ Goerigk, Lars; Hansen, Andreas; Bauer, Christoph; Ehrlich, Stephan;
+ Najibi, Asim; Grimme, Stefan. , 19 (48), (2017). 
+ A look at the density functional theory zoo with the advanced GMTKN55 database
+ for general main group thermochemistry, kinetics and noncovalent interactions.
+ https://doi.org/10.1039/C7CP04913G
+
+ Schuett, Ole; Messmer, Peter; Hutter, Juerg; VandeVondele, Joost. 
+ Electronic Structure Calculations on Graphics Processing Units, John
+ Wiley & Sons, Ltd, 173-190 (2016). 
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for
+ Linear Scaling Density Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ Heinecke, A; Henry, G; Hutchinson, M; Pabst, H. 
+ Proceedings of Intl. Supercomputing Conference, 981-991 (2016). 
+ LIBXSMM: Accelerating Small Matrix Multiplications
+ by Runtime Code Generation.
+ https://doi.org/10.1109/SC.2016.83
+
+ Borstnik, U; VandeVondele, J; Weber, V; Hutter, J. 
+ PARALLEL COMPUTING, 40 (5-6), 47-58 (2014). 
+ Sparse matrix multiplication: The distributed block-compressed sparse
+ row library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ Hutter, J; Iannuzzi, M; Schiffmann, F; VandeVondele, J. 
+ WIREs Comput Mol Sci., 4 (1), 15-25 (2014). 
+ CP2K: atomistic simulations of condensed matter systems.
+ https://doi.org/10.1002/wcms.1159
+
+ Marek, A; Blum, V; Johanni, R; Havu, V; Lang, B; Auckenthaler, T;
+ Heinecke, A; Bungartz, H; Lederer, H. 
+ Journal of Physics: Condensed Matter, 26 (21), (2014). 
+ The ELPA library: scalable parallel eigenvalue solutions for
+ electronic structure
+ theory and computational science.
+ https://doi.org/10.1088/0953-8984/26/21/213201
+
+ Grimme, S; Ehrlich, S; Goerigk, L. 
+ JOURNAL OF COMPUTATIONAL CHEMISTRY, 32, 1456 (2011). 
+ Effect of the damping function in dispersion corrected density functional theory.
+ https://doi.org/10.1002/jcc.21759
+
+ Grimme, S; Antony, J; Ehrlich, S; Krieg, H. 
+ JOURNAL OF CHEMICAL PHYSICS, 132 (15), 154104 (2010). 
+ A consistent and accurate ab initio parametrization of density
+ functional dispersion correction (DFT-D) for the 94 elements H-Pu.
+ https://doi.org/10.1063/1.3382344
+
+ VandeVondele, J; Hutter, J. 
+ JOURNAL OF CHEMICAL PHYSICS, 127 (11), 114105 (2007). 
+ Gaussian basis sets for accurate calculations on molecular systems in
+ gas and condensed phases.
+ https://doi.org/10.1063/1.2770708
+
+ Kuhne, TD; Krack, M; Mohamed, FR; Parrinello, M. 
+ PHYSICAL REVIEW LETTERS, 98 (6), 066401 (2007). 
+ Efficient and accurate Car-Parrinello-like approach to
+ Born-Oppenheimer molecular dynamics.
+ https://doi.org/10.1103/PhysRevLett.98.066401
+
+ Krack, M. 
+ THEORETICAL CHEMISTRY ACCOUNTS, 114 (1-3), 145-152 (2005). 
+ Pseudopotentials for H to Kr optimized for gradient-corrected
+ exchange-correlation functionals.
+ https://doi.org/10.1007/s00214-005-0655-y
+
+ VandeVondele, J; Krack, M; Mohamed, F; Parrinello, M; Chassaing, T;
+ Hutter, J. COMPUTER PHYSICS COMMUNICATIONS, 167 (2), 103-128 (2005). 
+ QUICKSTEP: Fast and accurate density functional calculations using a
+ mixed Gaussian and plane waves approach.
+ https://doi.org/10.1016/j.cpc.2004.12.014
+
+ Frigo, M; Johnson, SG. 
+ PROCEEDINGS OF THE IEEE, 93 (2), 216-231 (2005). 
+ The design and implementation of FFTW3.
+ https://doi.org/10.1109/JPROC.2004.840301
+
+ Kolafa, J. 
+ JOURNAL OF COMPUTATIONAL CHEMISTRY, 25 (3), 335-342 (2004). 
+ Time-reversible always stable predictor-corrector method for
+ molecular dynamics of polarizable molecules.
+ https://doi.org/10.1002/jcc.10385
+
+ VandeVondele, J; Hutter, J. 
+ JOURNAL OF CHEMICAL PHYSICS, 118 (10), 4365-4369 (2003). 
+ An efficient orbital transformation method for electronic structure
+ calculations.
+ https://doi.org/10.1063/1.1543154
+
+ Hartwigsen, C; Goedecker, S; Hutter, J. 
+ PHYSICAL REVIEW B, 58 (7), 3641-3662 (1998). 
+ Relativistic separable dual-space Gaussian pseudopotentials from H to Rn.
+ https://doi.org/10.1103/PhysRevB.58.3641
+
+ Lippert, G; Hutter, J; Parrinello, M. 
+ MOLECULAR PHYSICS, 92 (3), 477-487 (1997). 
+ A hybrid Gaussian and plane wave density functional scheme.
+ https://doi.org/10.1080/002689797170220
+
+ Perdew, JP; Burke, K; Ernzerhof, M. 
+ PHYSICAL REVIEW LETTERS, 77 (18), 3865-3868 (1996). 
+ Generalized gradient approximation made simple.
+ https://doi.org/10.1103/PhysRevLett.77.3865
+
+ Goedecker, S; Teter, M; Hutter, J. 
+ PHYSICAL REVIEW B, 54 (3), 1703-1710 (1996). 
+ Separable dual-space Gaussian pseudopotentials.
+ https://doi.org/10.1103/PhysRevB.54.1703
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.019    0.021  243.044  243.044
+ rep_env_calc_e_f                    19  2.0    0.002    0.002  242.447  242.447
+ qs_forces                           19  3.0    0.001    0.001  242.445  242.445
+ qs_energies                         19  4.0    0.001    0.001  226.933  226.940
+ scf_env_do_scf                      19  5.0    0.001    0.001  218.424  218.424
+ scf_env_do_scf_inner_loop          215  6.0    0.006    0.017  201.398  201.405
+ rebuild_ks_matrix                  234  7.8    0.001    0.001  194.134  194.205
+ qs_ks_build_kohn_sham_matrix       234  8.8    0.028    0.029  194.134  194.204
+ qs_ks_update_qs_env                234  7.0    0.001    0.001  178.673  178.741
+ qs_vxc_create                      234  9.8    0.007    0.007  143.677  143.775
+ xc_vxc_pw_create                   234 10.8    1.925    2.044  143.670  143.768
+ pw_transfer                       4465 12.0    0.458    0.495  125.975  140.956
+ fft_wrap_pw1pw2                   3997 13.1    0.050    0.053  123.095  137.992
+ fft_wrap_pw1pw2_230               2593 14.5    0.020    0.021  116.099  130.918
+ xc_pw_derive                      1404 12.8    0.021    0.022   81.639   96.822
+ xc_rho_set_and_dset_create         234 11.8    1.824    1.931   78.975   91.846
+ pw_gpu_r3dc1d_3d_ps               1891 14.8   17.481   17.729   62.770   77.772
+ xc_pw_divergence                   234 11.8    0.009    0.010   61.696   76.788
+ pw_gpu_c1dr3d_3d_ps               2106 15.5   21.760   22.179   60.248   60.518
+ mp_alltoall_z22v                  3997 17.1   36.732   52.393   36.732   52.393
+ xc_functional_eval                 234 12.8    0.004    0.004   39.315   52.148
+ pbe_lda_eval                       234 13.8   39.312   52.144   39.312   52.144
+ yz_to_x                           1891 15.8    9.259    9.623   32.676   47.950
+ qs_rho_update_rho_low              234  7.1    0.001    0.001   33.789   33.839
+ calculate_rho_elec                 234  8.1    1.358    1.360   33.789   33.839
+ density_rs2pw                      234  9.1    0.010    0.011   31.560   31.901
+ sum_up_and_integrate               234  9.8    0.003    0.003   30.533   30.594
+ integrate_v_rspace                 234 10.8    0.005    0.006   29.595   29.652
+ potential_pw2rs                    234 11.8    0.074    0.077   27.253   27.270
+ x_to_yz                           2106 16.5   12.073   12.166   25.387   25.782
+ init_scf_loop                       19  6.0    0.000    0.000   17.014   17.015
+ qs_ks_update_qs_env_forces          19  4.0    0.000    0.000   15.471   15.476
+ pw_derive                         1404 13.8   13.401   13.675   13.401   13.675
+ transfer_pw2rs                     974 12.6    0.011    0.012   13.179   13.205
+ transfer_pw2rs_230                 272 13.2    2.792    2.852   11.388   11.522
+ dbcsr_multiply_generic            4311 11.9    0.069    0.070   10.125   10.365
+ pw_copy                           2808 12.6    9.649    9.780    9.649    9.780
+ multiply_cannon                   4311 12.9    0.187    0.190    8.167    8.906
+ qs_scf_new_mos                     215  7.0    0.001    0.001    8.728    8.765
+ qs_scf_loop_do_ot                  215  8.0    0.001    0.001    8.727    8.764
+ pw_gpu_sf                         2106 16.5    8.332    8.727    8.332    8.727
+ pw_gpu_fg                         1891 15.8    8.355    8.672    8.355    8.672
+ multiply_cannon_loop              4311 13.9    0.172    0.176    6.659    8.457
+ ot_scf_mini                        215  9.0    0.002    0.002    8.150    8.253
+ pw_axpy                           2340 11.2    7.792    7.865    7.792    7.865
+ pw_poisson_solve                   234  9.8    1.222    1.224    6.961    6.961
+ transfer_rs2pw                     974 10.0    0.011    0.012    6.364    6.694
+ mp_waitany                        3264 13.0    5.503    6.064    5.503    6.064
+ ot_mini                            215 10.0    0.001    0.001    5.789    5.845
+ fft_wrap_pw1pw2_80                 468 13.4    0.003    0.004    5.225    5.257
+ qs_ot_get_derivative               215 11.0    0.001    0.001    4.977    5.068
+ transfer_rs2pw_230                 272 10.9    2.371    2.473    4.756    5.017
+ pw_gpu_ffc                        2106 16.5    4.712    4.993    4.712    4.993
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 3
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-05-19 13:29:17.817
+ ***** ** ***  *** **   PROGRAM RAN ON                                     r17n2
+ **    ****   ******    PROGRAM RAN BY                                   uh03203
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2414505
+  **** **  *******  **  PROGRAM STOPPED IN /gs/fs/tga-harada/Moin/HTP_MOF/mof_df
+                                           t/Review_one/new_calc/R2-3_zpe_entrop
+                                           y/runs/molecules
